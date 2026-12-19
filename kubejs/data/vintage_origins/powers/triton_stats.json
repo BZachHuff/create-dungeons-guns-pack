@@ -18,6 +18,18 @@
     ]
   },
   "water_breathing": {
-    "type": "origins:water_breathing"
+    "type": "origins:stacking_status_effect",
+    "min_stacks": 0,
+    "max_stacks": 1,
+    "duration_per_stack": 100,
+    "tick_rate": 20,
+    "effect": {
+      "effect": "minecraft:water_breathing",
+      "duration": 100,
+      "amplifier": 0,
+      "is_ambient": true,
+      "show_particles": false,
+      "show_icon": false
+    }
   }
 }
