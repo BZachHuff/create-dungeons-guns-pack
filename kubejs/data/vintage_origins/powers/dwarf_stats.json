@@ -1,0 +1,23 @@
+{
+  "type": "origins:attribute",
+  "modifiers": [
+    {
+      "name": "Dwarf armor",
+      "attribute": "minecraft:generic.armor",
+      "value": 2.0,
+      "operation": "addition"
+    },
+    {
+      "name": "Dwarf kb",
+      "attribute": "minecraft:generic.knockback_resistance",
+      "value": 0.2,
+      "operation": "addition"
+    },
+    {
+      "name": "Dwarf speed",
+      "attribute": "minecraft:generic.movement_speed",
+      "value": -0.1,
+      "operation": "multiply_base"
+    }
+  ]
+}

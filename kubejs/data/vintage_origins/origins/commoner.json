@@ -1,0 +1,10 @@
+{
+  "powers": [],
+  "icon": {
+    "item": "minecraft:bread"
+  },
+  "order": 0,
+  "impact": 0,
+  "name": "Commoner",
+  "description": "A jack-of-all-trades survivor. No specialized bonuses, no drawbacks."
+}

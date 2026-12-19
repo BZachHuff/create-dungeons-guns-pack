@@ -1,0 +1,12 @@
+{
+  "type": "origins:multiple",
+  "water_breathing": {
+    "type": "origins:water_breathing"
+  },
+  "fire_immune": {
+    "type": "origins:fire_immunity"
+  },
+  "heavy_sink": {
+    "type": "origins:ignore_water"
+  }
+}

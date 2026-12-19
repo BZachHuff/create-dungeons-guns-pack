@@ -1,0 +1,17 @@
+{
+  "type": "origins:attribute",
+  "modifiers": [
+    {
+      "name": "Delver kb",
+      "attribute": "minecraft:generic.knockback_resistance",
+      "value": 0.2,
+      "operation": "addition"
+    },
+    {
+      "name": "Delver swim",
+      "attribute": "forge:swim_speed",
+      "value": -0.15,
+      "operation": "multiply_base"
+    }
+  ]
+}

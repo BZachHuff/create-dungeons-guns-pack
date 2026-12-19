@@ -1,0 +1,13 @@
+name = "Iron's Lib"
+filename = "irons_lib-1.20.1-2.5.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9nfaJPtX/versions/uj5RMnom/irons_lib-1.20.1-2.5.0.jar"
+hash-format = "sha512"
+hash = "b2146d3b238517b8a42735b00a16775e1ddfbd7650f89873d8be6462a811bbeaf6cd64a885a0b7002444857dc20ff281ce61fda5f024ec9a00ae0b2d93441ecd"
+
+[update]
+[update.modrinth]
+mod-id = "9nfaJPtX"
+version = "uj5RMnom"

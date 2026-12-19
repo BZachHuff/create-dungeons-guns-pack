@@ -1,0 +1,12 @@
+{
+  "powers": [
+    "vintage_origins:corsair_stats"
+  ],
+  "icon": {
+    "item": "minecraft:spyglass"
+  },
+  "order": 6,
+  "impact": 2,
+  "name": "Corsair",
+  "description": "Sea raider and gunman. +30% Swim Speed, +10% Projectile Damage, +10% Attack Speed, but -2 Max Health."
+}

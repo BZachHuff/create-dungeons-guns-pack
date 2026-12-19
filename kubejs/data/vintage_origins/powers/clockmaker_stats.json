@@ -1,0 +1,35 @@
+{
+  "type": "origins:attribute",
+  "modifiers": [
+    {
+      "name": "Clockmaker speed",
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.15,
+      "operation": "multiply_base"
+    },
+    {
+      "name": "Clockmaker attack speed",
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.15,
+      "operation": "multiply_base"
+    },
+    {
+      "name": "Clockmaker reach",
+      "attribute": "forge:block_reach",
+      "value": 1.0,
+      "operation": "addition"
+    },
+    {
+      "name": "Clockmaker health",
+      "attribute": "minecraft:generic.max_health",
+      "value": -4.0,
+      "operation": "addition"
+    },
+    {
+      "name": "Clockmaker damage",
+      "attribute": "minecraft:generic.attack_damage",
+      "value": -0.1,
+      "operation": "multiply_base"
+    }
+  ]
+}

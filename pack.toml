@@ -1,0 +1,13 @@
+name = "Create Dungeons & Guns"
+author = "ServerAdmin"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "6d2f3b71daee887d5f1c8fe9443a2859a38c6c805f9912d4cd6a612ab1774e11"
+
+[versions]
+forge = "47.4.32"
+minecraft = "1.20.1"

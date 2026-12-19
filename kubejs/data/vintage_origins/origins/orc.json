@@ -1,0 +1,13 @@
+{
+  "powers": [
+    "vintage_origins:orc_stats",
+    "vintage_origins:heavy_appetite"
+  ],
+  "icon": {
+    "item": "minecraft:iron_axe"
+  },
+  "order": 4,
+  "impact": 2,
+  "name": "Orc",
+  "description": "Tough and fierce. +4 Max Health, +15% Melee Damage, but higher hunger drain."
+}

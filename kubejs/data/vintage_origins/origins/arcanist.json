@@ -1,0 +1,12 @@
+{
+  "powers": [
+    "vintage_origins:arcanist_stats"
+  ],
+  "icon": {
+    "item": "irons_spellbooks:arcane_essence"
+  },
+  "order": 5,
+  "impact": 2,
+  "name": "Arcanist",
+  "description": "Attuned to dungeon magic. +50 Max Mana and +15% Spell Power, but -2 Max Health and -10% Melee Damage."
+}

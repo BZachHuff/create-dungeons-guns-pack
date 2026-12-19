@@ -1,0 +1,37 @@
+{
+  "type": "origins:multiple",
+  "attributes": {
+    "type": "origins:attribute",
+    "modifiers": [
+      {
+        "name": "Halfling speed",
+        "attribute": "minecraft:generic.movement_speed",
+        "value": 0.15,
+        "operation": "multiply_base"
+      },
+      {
+        "name": "Halfling health",
+        "attribute": "minecraft:generic.max_health",
+        "value": -4.0,
+        "operation": "addition"
+      },
+      {
+        "name": "Halfling melee",
+        "attribute": "minecraft:generic.attack_damage",
+        "value": -0.1,
+        "operation": "multiply_base"
+      }
+    ]
+  },
+  "soft_landing": {
+    "type": "origins:modify_damage_taken",
+    "damage_condition": {
+      "type": "origins:in_tag",
+      "tag": "minecraft:is_fall"
+    },
+    "modifier": {
+      "operation": "multiply_base",
+      "value": -0.5
+    }
+  }
+}

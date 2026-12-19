@@ -1,0 +1,13 @@
+{
+  "powers": [
+    "vintage_origins:dwarf_stats",
+    "vintage_origins:dwarf_mining"
+  ],
+  "icon": {
+    "item": "minecraft:iron_ingot"
+  },
+  "order": 3,
+  "impact": 2,
+  "name": "Dwarf",
+  "description": "Stout and resilient. +20% Mining Speed, +2 Armor, +20% Knockback Resistance, but -10% Movement Speed."
+}

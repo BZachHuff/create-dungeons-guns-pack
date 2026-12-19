@@ -1,0 +1,29 @@
+{
+  "type": "origins:attribute",
+  "modifiers": [
+    {
+      "name": "Arcanist max mana",
+      "attribute": "irons_spellbooks:max_mana",
+      "value": 50.0,
+      "operation": "addition"
+    },
+    {
+      "name": "Arcanist spell power",
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.15,
+      "operation": "multiply_base"
+    },
+    {
+      "name": "Arcanist health",
+      "attribute": "minecraft:generic.max_health",
+      "value": -2.0,
+      "operation": "addition"
+    },
+    {
+      "name": "Arcanist melee",
+      "attribute": "minecraft:generic.attack_damage",
+      "value": -0.1,
+      "operation": "multiply_base"
+    }
+  ]
+}

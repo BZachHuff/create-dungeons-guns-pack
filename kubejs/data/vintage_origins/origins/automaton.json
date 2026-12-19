@@ -1,0 +1,13 @@
+{
+  "powers": [
+    "vintage_origins:automaton_stats",
+    "vintage_origins:automaton_traits"
+  ],
+  "icon": {
+    "item": "create:brass_ingot"
+  },
+  "order": 5,
+  "impact": 3,
+  "name": "Automaton",
+  "description": "A heavy brass construct. +4 Armor, +25% Knockback Resistance, Fire & Drowning immunity, but -10% Speed and sinks in water."
+}

@@ -1,0 +1,16 @@
+{
+  "replace": true,
+  "order": 0,
+  "enabled": true,
+  "name": "Race",
+  "origins": [
+    "vintage_origins:human",
+    "vintage_origins:elf",
+    "vintage_origins:goblin",
+    "vintage_origins:dwarf",
+    "vintage_origins:orc",
+    "vintage_origins:automaton",
+    "vintage_origins:triton",
+    "vintage_origins:halfling"
+  ]
+}

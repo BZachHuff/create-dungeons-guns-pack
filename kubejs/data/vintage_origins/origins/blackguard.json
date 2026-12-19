@@ -1,0 +1,13 @@
+{
+  "powers": [
+    "vintage_origins:blackguard_stats",
+    "vintage_origins:heavy_appetite"
+  ],
+  "icon": {
+    "item": "minecraft:iron_sword"
+  },
+  "order": 1,
+  "impact": 2,
+  "name": "Blackguard",
+  "description": "A hardened frontline soldier. +4 Max Health, +15% Melee Damage, +2 Armor, but slower movement and higher hunger drain."
+}

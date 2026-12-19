@@ -1,0 +1,463 @@
+hash-format = "sha256"
+
+[[files]]
+file = "kubejs/README.txt"
+hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
+
+[[files]]
+file = "kubejs/config/common.json"
+hash = "e00a67922942660d77c213379b5128a46c5abc894178b0be04006d325ff5f6b3"
+
+[[files]]
+file = "kubejs/config/common.properties"
+hash = "37ab223e0f7bd3c3fbf55893e53e8405e3601ef87a4aa982d92db9eb424a1c28"
+
+[[files]]
+file = "kubejs/config/web_server.json"
+hash = "66f7aabf186fa5aaa873aefa7358f2e5734b1ac75e1d916c32c070779ffb4ded"
+
+[[files]]
+file = "kubejs/data/dungeons_arise/worldgen/structure_set/major_structures.json"
+hash = "99da54e86a5ab2a29bdb2c37c9d5b178a74642be65c9a6de172893a20db4901b"
+
+[[files]]
+file = "kubejs/data/dungeons_arise/worldgen/structure_set/minor_structures.json"
+hash = "7092d08194e87d36b9a5f83c6145fe94bdbfdbb8c13d74e5c514480233d92a4a"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/worldgen/structure_set/ancient_battleground.json"
+hash = "5c5fc95d787152a169738e358f270da9a4df6f2ae34df05b286f6833e5f5dff7"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/worldgen/structure_set/catacombs.json"
+hash = "b02873474209f35fb80e95fa778cb107c5765882627e89c0ded0cafa1b4abd71"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/worldgen/structure_set/citadel.json"
+hash = "3d14f87dcb0dd8e01eb9402e81c6b6bcbb67b5ed34a56200c522bf4b0738e805"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/worldgen/structure_set/evoker_fort.json"
+hash = "65a394d842a86d7df7b12f54901dca6e6f8c32dfb2d7d49b8c369028580e86b7"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/worldgen/structure_set/ice_spider_den.json"
+hash = "fda8671f3540eba194dfa2e105130ebd5ba69350c508654d3a96d9131b96672b"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/worldgen/structure_set/impaled_icebreaker.json"
+hash = "46924f4757f19a4a703e5e1948e991687efbe486335b2dbf66d7af21ca87c54e"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/worldgen/structure_set/mangrove_hut.json"
+hash = "aa40489b781f7e89fd3ba7694c44e0b24b42b5c17f7a59d1eba31828a29d4eba"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/worldgen/structure_set/mountain_tower.json"
+hash = "e1d0cd743347547c6c5ef4980574c46388fc70dd1177da265ddfc8fcd4ef94c0"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/worldgen/structure_set/pyromancer_tower.json"
+hash = "9dfc53a832b4f7d5494368342805c2df89aaf990c2b397fb6abbfdfcb44516ea"
+
+[[files]]
+file = "kubejs/data/minecolonies/worldgen/structure_set/amazon_camp.json"
+hash = "768b76c2be3c398ce5ef58c4591e24211379d253a49915fe26696d27591b2bef"
+
+[[files]]
+file = "kubejs/data/minecolonies/worldgen/structure_set/barbarian_camp.json"
+hash = "59ecd5edd31a8b745c4cfa5ce14df6a94a774a70ca9c9113f267abe2876e40e3"
+
+[[files]]
+file = "kubejs/data/minecolonies/worldgen/structure_set/desert_camp.json"
+hash = "9d22d9c35bb8f172025bccb7b12805722e52d8c72b19fa2ee38f8582e043dea5"
+
+[[files]]
+file = "kubejs/data/minecolonies/worldgen/structure_set/empty_colony.json"
+hash = "3a4eb4875f7c99bb61bc28a90513e89a31572c11ee449e71304d49f3333e5449"
+
+[[files]]
+file = "kubejs/data/minecolonies/worldgen/structure_set/ship.json"
+hash = "9358b3f3ee992539936bf044e1af02784b7e80e53d7883849b7bad2702c30cf1"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/structure_set/villages.json"
+hash = "9625fd65791db57e949e393fc725898c2879e22e74810945ccb9a91b1d63b55a"
+
+[[files]]
+file = "kubejs/data/origins/origin_layers/origin.json"
+hash = "dd4bbc24b6b098ea30c3d7a7254b9fc8ef90ef0f06078bf9a50f71eed7c3eb83"
+
+[[files]]
+file = "kubejs/data/vintage_origins/origin_layers/class.json"
+hash = "7379d6b1884fae08fb5c3f28461f50e7aa3c80c2c21c2cabd9030060e766779a"
+
+[[files]]
+file = "kubejs/data/vintage_origins/origins/arcanist.json"
+hash = "0771b0abed45cc43c391f1573b355c09eebec579cff3d24b1791fffb596d5cf8"
+
+[[files]]
+file = "kubejs/data/vintage_origins/origins/automaton.json"
+hash = "dede6f79d6ccbc3688f845bdcabf9ee692ed9efe3a1e72436bae3fa64e9d1f8a"
+
+[[files]]
+file = "kubejs/data/vintage_origins/origins/blackguard.json"
+hash = "2b71ad8669feadcbd708a1bc282f47959e9ad1acce8ec83db3c3fc00abf170fe"
+
+[[files]]
+file = "kubejs/data/vintage_origins/origins/clockmaker.json"
+hash = "955efdd28c667abeb6b794b2181accd12b2a889d2da157d86d2c227342d77610"
+
+[[files]]
+file = "kubejs/data/vintage_origins/origins/commoner.json"
+hash = "f42eb851164996fd494d0fdcb50c25bcf6c95088c78342c79fe73094c2aa6c3b"
+
+[[files]]
+file = "kubejs/data/vintage_origins/origins/corsair.json"
+hash = "0129bb34bf66dadf6dfb00c82a5d74ece54af1008c5f137955318336a62e7710"
+
+[[files]]
+file = "kubejs/data/vintage_origins/origins/delver.json"
+hash = "81ad8189731d79aabace77a9532f368859f4b4c91337d461bcd9976ac530ed43"
+
+[[files]]
+file = "kubejs/data/vintage_origins/origins/dwarf.json"
+hash = "e06b1f1e66bdd1c9f82a31a7c3bb94131a8ad86ac28028e62e6ae9f0d7517ec8"
+
+[[files]]
+file = "kubejs/data/vintage_origins/origins/elf.json"
+hash = "0f7586db50d920620ec979a4d67d7f82ced31d54e7ae1b2b80beb2ea60dd70b1"
+
+[[files]]
+file = "kubejs/data/vintage_origins/origins/goblin.json"
+hash = "72a052418ee195ae7f72d5c786aebad7c4ba1e32a21c987f8c92251b5ae3deb0"
+
+[[files]]
+file = "kubejs/data/vintage_origins/origins/halfling.json"
+hash = "620f818b53f51eed3419b94986beb8e3ef3adaeb80a46b905c9db5c2dc022c92"
+
+[[files]]
+file = "kubejs/data/vintage_origins/origins/human.json"
+hash = "ab3e4bb695f62f151e71f8b2b2d2c9ef956e6b78f86e8c7d5063b944b75a74f5"
+
+[[files]]
+file = "kubejs/data/vintage_origins/origins/hunter.json"
+hash = "bfead86a739d222763244fc62da8fb4990493ed812233a275cef4dd7ce365300"
+
+[[files]]
+file = "kubejs/data/vintage_origins/origins/orc.json"
+hash = "49b418a4d02a14d1eb1914835edd089518643a48fb29d387476543ba65178bc7"
+
+[[files]]
+file = "kubejs/data/vintage_origins/origins/scavenger.json"
+hash = "aff7c386bab2d52996877c9ef693beca44312f62a76fbed0d4cf060ee1550b5e"
+
+[[files]]
+file = "kubejs/data/vintage_origins/origins/triton.json"
+hash = "64e95c365cc6314eb85af822d244b34e949a77f3c335bb4b250895f14e3afa04"
+
+[[files]]
+file = "kubejs/data/vintage_origins/powers/arcanist_stats.json"
+hash = "7b404179d47d8ff04645214d4127a746046f2f1883901c8c9e4b18b7085cd99f"
+
+[[files]]
+file = "kubejs/data/vintage_origins/powers/automaton_stats.json"
+hash = "134b8a4e82b312cd27d9abb72eebe3426063260803c7308797da4bc115240fa9"
+
+[[files]]
+file = "kubejs/data/vintage_origins/powers/automaton_traits.json"
+hash = "22923a03b1d845927888a51293f77e569759388ca6d001315db34a8f8dc08e29"
+
+[[files]]
+file = "kubejs/data/vintage_origins/powers/blackguard_stats.json"
+hash = "12afe8febea587e29469ebe0f4e5d2861d2f264584d749de2f6c4ad977ea4f20"
+
+[[files]]
+file = "kubejs/data/vintage_origins/powers/clockmaker_stats.json"
+hash = "2baf334f8399b222e898383b3784b41004069e953293a07191a86f0e89c892cc"
+
+[[files]]
+file = "kubejs/data/vintage_origins/powers/corsair_stats.json"
+hash = "6b10b6ceceb06ef913a602edb5d6f137610ac0cd66e20523ffe7e26f2d3adf86"
+
+[[files]]
+file = "kubejs/data/vintage_origins/powers/delver_mining.json"
+hash = "a870ed0159e61e8a3d46abeb1db7c96660bddd8ab6d117b7da25f17a701e7b07"
+
+[[files]]
+file = "kubejs/data/vintage_origins/powers/delver_stats.json"
+hash = "af9a43c78d6e5cfd0de339e1322b4a575efa02b9d285e78b6acdd9fa3adc3e0f"
+
+[[files]]
+file = "kubejs/data/vintage_origins/powers/delver_vision.json"
+hash = "bfcbaea744d6e8c75db7dc07452cc60c799b8c84de3a148952a9b376c8b75935"
+
+[[files]]
+file = "kubejs/data/vintage_origins/powers/dwarf_mining.json"
+hash = "95c487d972cf0c6d0ee70b6a5b55fc69924f9cb68f8e513977d7990e1cf360bf"
+
+[[files]]
+file = "kubejs/data/vintage_origins/powers/dwarf_stats.json"
+hash = "bf56706315b69992efde31e802369bf83b945deda6d9946945c3f172c6108548"
+
+[[files]]
+file = "kubejs/data/vintage_origins/powers/elf_stats.json"
+hash = "9be5e40b610b1714585357a2e51c8506cbc7278a58acbabbae8e6b1ede5cd7e7"
+
+[[files]]
+file = "kubejs/data/vintage_origins/powers/goblin_stats.json"
+hash = "7c607fc9da32149b2f842b1ab655b8e7ea3813fc23e3f888063b4343fee0906a"
+
+[[files]]
+file = "kubejs/data/vintage_origins/powers/halfling_stats.json"
+hash = "221fc42d45cee862677ca5be110d01a8f50b4966130cc1156034774b09c092f5"
+
+[[files]]
+file = "kubejs/data/vintage_origins/powers/heavy_appetite.json"
+hash = "2b3d711fe4759b7aaf1e684aac1d5dca4f32422c6ffe1b0cc0f3587ba46e9948"
+
+[[files]]
+file = "kubejs/data/vintage_origins/powers/hunter_stats.json"
+hash = "459a1da0bd9e0e618b22cfeb6958f57e9d32b574042be20a7c564d9bcb8a9c88"
+
+[[files]]
+file = "kubejs/data/vintage_origins/powers/orc_stats.json"
+hash = "682199cbb5637383ac55ca61c52ba9c5062a1b968667b27fc0f67bf7b8e6b010"
+
+[[files]]
+file = "kubejs/data/vintage_origins/powers/scavenger_stats.json"
+hash = "58fa411cfb5b60b61156c67b369e76d5ac2499ea11ef81b07a9aab53d979723d"
+
+[[files]]
+file = "kubejs/data/vintage_origins/powers/triton_stats.json"
+hash = "eeb7ac602a68f3c798acf12b2d0166243409c12a6d57c4ad9dfd2d22ac4d7691"
+
+[[files]]
+file = "kubejs/server_scripts/loot_magic_gate.js"
+hash = "3bcb262239618333db1495dfc7d72e6d66f19115c330e998da7760ddb3c6ce59"
+
+[[files]]
+file = "kubejs/server_scripts/progression.js"
+hash = "e5b72954e81d8c7e22aaccbafe37790bd37f204b32dfa9f12f5909d496532db6"
+
+[[files]]
+file = "kubejs/server_scripts/teams_nametags.js"
+hash = "95164c04859ac3cf6b9ceed6eaee885132fbcb135e538f9583ee6277330d36ae"
+
+[[files]]
+file = "kubejs/startup_scripts/main.js"
+hash = "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe"
+
+[[files]]
+file = "mods/antique-atlas-4.pw.toml"
+hash = "462711ce0b01972d8c08e2501860015ecc1b0c4df9ffad951de43b4dab393462"
+metafile = true
+
+[[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "4e81241ba2da06f425efc5e09fb6b38470125c1581c39e1310c5843a0b96ec76"
+metafile = true
+
+[[files]]
+file = "mods/blockui-1.20.1-1.0.193.jar"
+hash = "0658aea747cfaea37171ea0794e420c4ac40e638b1d7dec50d196086b80a4cb7"
+
+[[files]]
+file = "mods/caelus.pw.toml"
+hash = "8a8ea0af79b88d9c192d208aa5be4bacd934e2b92d4721566e2e796eb9761e10"
+metafile = true
+
+[[files]]
+file = "mods/connector.pw.toml"
+hash = "28ec0fe825391261f68b2de4f7719f29dbc7b8c5a02876e6acfde975375cf3f4"
+metafile = true
+
+[[files]]
+file = "mods/controlify-forgified.pw.toml"
+hash = "c62b1c1c88c41c789642ea71e2577569a923da00f88d415b9677214ad09f89e7"
+metafile = true
+
+[[files]]
+file = "mods/create-clockwork.pw.toml"
+hash = "55742f9188bb01ca16ba59c097bf30d6bc235cfe81263f6b1aa4780ecb6343d8"
+metafile = true
+
+[[files]]
+file = "mods/create.pw.toml"
+hash = "fb5c251cf4997fa65ca043bab7c9ecbd02e108031584a3e26276b77d212de23c"
+metafile = true
+
+[[files]]
+file = "mods/curios.pw.toml"
+hash = "9eefd607e0d54ec444e798ccdeede1a09a3939440bd1e11c11b84c07a5134be2"
+metafile = true
+
+[[files]]
+file = "mods/dimensional-dungeons.pw.toml"
+hash = "f2d6e4f93abbd4efdad16d85653a878415a43a7f389d12c3f0a4afdb5d002745"
+metafile = true
+
+[[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "8516ac7d8185463139fa219a639c4e3dede278cbfbc93922f98cc260c60189bb"
+metafile = true
+
+[[files]]
+file = "mods/domum_ornamentum-1.20.1-1.0.304-snapshot-universal.jar"
+hash = "3a5e8495da3acb3b331393d5131cef03068ee5df2164828e9c22a472f071455f"
+
+[[files]]
+file = "mods/embeddium.pw.toml"
+hash = "5ec0c37f3f4ad07a40c10376668bca80334ddb7ad2bab06eb4de8f7aac339c8e"
+metafile = true
+
+[[files]]
+file = "mods/eureka.pw.toml"
+hash = "2fce888b06f67957af82cb0a4fcba9697e8ba79e735163fd1838c6903a70f52c"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "902bac905b93271f02bd0951a22bac06a3da24f5c237fcaeb469e14a7679e508"
+metafile = true
+
+[[files]]
+file = "mods/forgified-fabric-api.pw.toml"
+hash = "834dfc3eac7e8cbfe203578f1120ba298711f0426133950ce8972f5afc025a4d"
+metafile = true
+
+[[files]]
+file = "mods/geckolib.pw.toml"
+hash = "853f2039732e29bee9d6a2654df5b3e7d24c65f4a2e036e80016391d7d7cc7b8"
+metafile = true
+
+[[files]]
+file = "mods/irons-lib.pw.toml"
+hash = "f4adb30ab53910977c61a32bc9ef0edea00e3e59fee515b7e6a1d955287240e1"
+metafile = true
+
+[[files]]
+file = "mods/irons-spells-n-spellbooks.pw.toml"
+hash = "4d43068c11702bb20e40fd2196af5e62d283f0972ebb62251ea6fdf12ab890e5"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "3800e75f8e663c44bb5714d3400d0edfb751163494eaf1db05b57ebd7af46e93"
+metafile = true
+
+[[files]]
+file = "mods/kelvin-vs.pw.toml"
+hash = "45d50dd882397b084631f0a14456d3be67c89d6f51b9d31ef6f7ef3aa0e04327"
+metafile = true
+
+[[files]]
+file = "mods/kotlin-for-forge.pw.toml"
+hash = "4ddbcb4b40cfb767f4b57e031c9e7c2aabd99b3ee172e9639f79367428f1fd0c"
+metafile = true
+
+[[files]]
+file = "mods/kubejs-create.pw.toml"
+hash = "e9ea701c9fc9bb54d1bd3b6998403a229f896449c0d15b5df23dc46e20ac5092"
+metafile = true
+
+[[files]]
+file = "mods/kubejs.pw.toml"
+hash = "9ec37ad87c0c174bdafe7d52fc98f96b83aaef0ad42ae59e196655d3d784f31f"
+metafile = true
+
+[[files]]
+file = "mods/lithostitched.pw.toml"
+hash = "9d5803fdca0759e3b94133ae7cfb6cd5f766aa5780935a6607a7a4d165041245"
+metafile = true
+
+[[files]]
+file = "mods/lootjs.pw.toml"
+hash = "3e33e0b6b8e3344678161758972264b069d8dbed72ae2ac3791843aa661bde5b"
+metafile = true
+
+[[files]]
+file = "mods/lootr.pw.toml"
+hash = "66bcfe786e6bbdee6f7ea0805ec3d2561b41285a5c77f1e465e80f4c2fd9200c"
+metafile = true
+
+[[files]]
+file = "mods/mcqoy.pw.toml"
+hash = "4060d5afd849f988fab9dd602998144180149f547f6f5052ab7f12538f84d49c"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "25b6b5a52309c7e22f51292f4a5146f8a8a3a4de747785580396883a0ea40944"
+metafile = true
+
+[[files]]
+file = "mods/minecolonies-1.20.1-1.1.1318.jar"
+hash = "070d6a09973f516f59eb9adbe0f9fff2cd79e62ffc7fa77ab33c5bcc61766c7f"
+
+[[files]]
+file = "mods/modernfix.pw.toml"
+hash = "6eb583c87172436ffab525d1d808671f4472106632288fcc766aafab8fcb4cde"
+metafile = true
+
+[[files]]
+file = "mods/multipiston-1.20-0.0.47-snapshot.jar"
+hash = "ea41ccf857b3dd9cb7b1128f982fa138f1a62fdb6a4995adbd99eff963d71721"
+
+[[files]]
+file = "mods/origins-forge.pw.toml"
+hash = "736d3d09ea2fb87f8477f72d81a1f17b8ba6ad61a9cee9c122a37b2ccbdd62c9"
+metafile = true
+
+[[files]]
+file = "mods/playeranimator.pw.toml"
+hash = "765987a78e5d8c782d0da2de99998b43b5907d6c41347d3804045ad109e4a586"
+metafile = true
+
+[[files]]
+file = "mods/rhino.pw.toml"
+hash = "5b92406160d9ea8a61ddf111caaecb7f6283678e2c40b08b72dce3eeaf20dc96"
+metafile = true
+
+[[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "9869dd37811db66dd0ce07ff723c6e35e4fd855906b34af2b5cd2c13b21d1f5e"
+metafile = true
+
+[[files]]
+file = "mods/structurize-1.20.1-1.0.826.jar"
+hash = "450f8dba5fe69eb49aa3c8cd01436de11dd4285d3522f8af27f57c6d72679320"
+
+[[files]]
+file = "mods/surveyor.pw.toml"
+hash = "fb69c986964628b74a5287f8128f17d1f1fb4aef9c18e610cbb389bfe6dddb47"
+metafile = true
+
+[[files]]
+file = "mods/tectonic.pw.toml"
+hash = "4dfde3652243cfdfe5ee680d783204b4894420484bfaf38e6163302aa13bf6fd"
+metafile = true
+
+[[files]]
+file = "mods/timeless-and-classics-zero.pw.toml"
+hash = "a60c348bff2f7e1214cfb9aae908b5abce7c685827c441eb26902db9531604af"
+metafile = true
+
+[[files]]
+file = "mods/valkyrien-skies.pw.toml"
+hash = "380bacc16e7736fc791bfd34ab38684d69642a93b80da0543cd06b7cee8a36d0"
+metafile = true
+
+[[files]]
+file = "mods/when-dungeons-arise.pw.toml"
+hash = "1901cefc095dfaeafb78fc34610febb36f9e4a0ae32f7b96f484f0dacc94c681"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "f3b3d035b89519faccc4ddd8b0b4407ce96c0eb49068fe50a445d43a3baa8bea"
+metafile = true
+
+[[files]]
+file = "packwiz-installer-bootstrap.jar"
+hash = "a8fbb24dc604278e97f4688e82d3d91a318b98efc08d5dbfcbcbcab6443d116c"

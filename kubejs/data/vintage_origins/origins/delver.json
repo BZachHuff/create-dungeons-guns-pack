@@ -1,0 +1,14 @@
+{
+  "powers": [
+    "vintage_origins:delver_stats",
+    "vintage_origins:delver_mining",
+    "vintage_origins:delver_vision"
+  ],
+  "icon": {
+    "item": "minecraft:iron_pickaxe"
+  },
+  "order": 4,
+  "impact": 2,
+  "name": "Delver",
+  "description": "A stout underground miner. +25% Mining Speed, +20% Knockback Resistance, and Night Vision, but slower in water."
+}

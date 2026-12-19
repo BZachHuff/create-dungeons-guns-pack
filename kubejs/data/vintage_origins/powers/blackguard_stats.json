@@ -1,0 +1,29 @@
+{
+  "type": "origins:attribute",
+  "modifiers": [
+    {
+      "name": "Blackguard health",
+      "attribute": "minecraft:generic.max_health",
+      "value": 4.0,
+      "operation": "addition"
+    },
+    {
+      "name": "Blackguard damage",
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.15,
+      "operation": "multiply_base"
+    },
+    {
+      "name": "Blackguard armor",
+      "attribute": "minecraft:generic.armor",
+      "value": 2.0,
+      "operation": "addition"
+    },
+    {
+      "name": "Blackguard speed",
+      "attribute": "minecraft:generic.movement_speed",
+      "value": -0.1,
+      "operation": "multiply_base"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "powers": [
+    "vintage_origins:goblin_stats",
+    "vintage_origins:delver_vision"
+  ],
+  "icon": {
+    "item": "minecraft:gold_nugget"
+  },
+  "order": 2,
+  "impact": 2,
+  "name": "Goblin",
+  "description": "Nimble and nocturnal. +15% Movement Speed, +15% Attack Speed, Night Vision, but -4 Max Health."
+}

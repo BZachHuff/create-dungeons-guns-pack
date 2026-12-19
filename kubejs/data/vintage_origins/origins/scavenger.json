@@ -1,0 +1,12 @@
+{
+  "powers": [
+    "vintage_origins:scavenger_stats"
+  ],
+  "icon": {
+    "item": "minecraft:rotten_flesh"
+  },
+  "order": 7,
+  "impact": 2,
+  "name": "Scavenger",
+  "description": "Iron-gutted survivor. Immune to Poison and Hunger (eat anything safely) and +2 Max Health, but -10% Melee Damage."
+}

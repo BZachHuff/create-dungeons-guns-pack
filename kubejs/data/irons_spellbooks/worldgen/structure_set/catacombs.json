@@ -1,0 +1,14 @@
+﻿{
+    "placement":  {
+                      "type":  "minecraft:random_spread",
+                      "salt":  1794563212,
+                      "separation":  259,
+                      "spacing":  360
+                  },
+    "structures":  [
+                       {
+                           "structure":  "irons_spellbooks:catacombs",
+                           "weight":  1
+                       }
+                   ]
+}

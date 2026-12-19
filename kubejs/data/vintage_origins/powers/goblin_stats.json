@@ -1,0 +1,23 @@
+{
+  "type": "origins:attribute",
+  "modifiers": [
+    {
+      "name": "Goblin speed",
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.15,
+      "operation": "multiply_base"
+    },
+    {
+      "name": "Goblin attack speed",
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.15,
+      "operation": "multiply_base"
+    },
+    {
+      "name": "Goblin health",
+      "attribute": "minecraft:generic.max_health",
+      "value": -4.0,
+      "operation": "addition"
+    }
+  ]
+}

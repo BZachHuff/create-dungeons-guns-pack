@@ -1,0 +1,12 @@
+{
+  "powers": [
+    "vintage_origins:triton_stats"
+  ],
+  "icon": {
+    "item": "minecraft:prismarine_shard"
+  },
+  "order": 6,
+  "impact": 2,
+  "name": "Triton",
+  "description": "Ocean-born explorer. +80% Swim Speed and Water Breathing, but -5% land Movement Speed."
+}

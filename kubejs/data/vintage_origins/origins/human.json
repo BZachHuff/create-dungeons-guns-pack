@@ -1,0 +1,10 @@
+{
+  "powers": [],
+  "icon": {
+    "item": "minecraft:player_head"
+  },
+  "order": 0,
+  "impact": 0,
+  "name": "Human",
+  "description": "Adaptable and balanced. Standard health and stats with no racial drawbacks."
+}

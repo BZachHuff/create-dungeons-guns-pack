@@ -1,0 +1,12 @@
+{
+  "powers": [
+    "vintage_origins:hunter_stats"
+  ],
+  "icon": {
+    "item": "minecraft:bow"
+  },
+  "order": 3,
+  "impact": 2,
+  "name": "Hunter",
+  "description": "A keen-eyed marksman. +10% Movement Speed and +15% Projectile Damage, but -4 Max Health and -15% Melee Damage."
+}

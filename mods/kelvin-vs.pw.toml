@@ -1,0 +1,13 @@
+name = "Kelvin"
+filename = "kelvin-1.20.1-0.5.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/dJYaD0al/versions/ksuir4gC/kelvin-1.20.1-0.5.2.jar"
+hash-format = "sha512"
+hash = "be37482d3a2253b120339e07c551107fb32ea66f6708f5268457f20700e820d862ca10c802d4df44ab21792f6f284dd7c5ebbd4d88501eedef6396ae6ae8e0cd"
+
+[update]
+[update.modrinth]
+mod-id = "dJYaD0al"
+version = "ksuir4gC"

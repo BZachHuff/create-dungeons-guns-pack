@@ -1,0 +1,33 @@
+{
+  "type": "origins:multiple",
+  "attributes": {
+    "type": "origins:attribute",
+    "modifiers": [
+      {
+        "name": "Corsair swim",
+        "attribute": "forge:swim_speed",
+        "value": 0.3,
+        "operation": "multiply_base"
+      },
+      {
+        "name": "Corsair attack speed",
+        "attribute": "minecraft:generic.attack_speed",
+        "value": 0.1,
+        "operation": "multiply_base"
+      },
+      {
+        "name": "Corsair health",
+        "attribute": "minecraft:generic.max_health",
+        "value": -2.0,
+        "operation": "addition"
+      }
+    ]
+  },
+  "ranged_bonus": {
+    "type": "origins:modify_projectile_damage",
+    "modifier": {
+      "operation": "multiply_base",
+      "value": 0.1
+    }
+  }
+}

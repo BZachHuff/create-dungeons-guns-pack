@@ -1,0 +1,12 @@
+{
+  "powers": [
+    "vintage_origins:halfling_stats"
+  ],
+  "icon": {
+    "item": "minecraft:rabbit_foot"
+  },
+  "order": 7,
+  "impact": 2,
+  "name": "Halfling",
+  "description": "Nimble and lucky. +15% Movement Speed and 50% reduced fall damage, but -4 Max Health and -10% Melee Damage."
+}

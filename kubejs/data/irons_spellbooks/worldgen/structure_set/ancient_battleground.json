@@ -1,0 +1,14 @@
+﻿{
+    "placement":  {
+                      "type":  "minecraft:random_spread",
+                      "salt":  1111569999,
+                      "separation":  180,
+                      "spacing":  250
+                  },
+    "structures":  [
+                       {
+                           "structure":  "irons_spellbooks:ancient_battleground",
+                           "weight":  1
+                       }
+                   ]
+}

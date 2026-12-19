@@ -1,0 +1,27 @@
+{
+  "type": "origins:multiple",
+  "attributes": {
+    "type": "origins:attribute",
+    "modifiers": [
+      {
+        "name": "Scavenger health",
+        "attribute": "minecraft:generic.max_health",
+        "value": 2.0,
+        "operation": "addition"
+      },
+      {
+        "name": "Scavenger melee",
+        "attribute": "minecraft:generic.attack_damage",
+        "value": -0.1,
+        "operation": "multiply_base"
+      }
+    ]
+  },
+  "iron_stomach": {
+    "type": "origins:effect_immunity",
+    "effects": [
+      "minecraft:poison",
+      "minecraft:hunger"
+    ]
+  }
+}

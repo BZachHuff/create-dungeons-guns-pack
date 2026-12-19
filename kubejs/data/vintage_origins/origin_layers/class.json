@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "order": 1,
+  "enabled": true,
+  "name": "Class",
+  "origins": [
+    "vintage_origins:commoner",
+    "vintage_origins:blackguard",
+    "vintage_origins:clockmaker",
+    "vintage_origins:hunter",
+    "vintage_origins:delver",
+    "vintage_origins:arcanist",
+    "vintage_origins:corsair",
+    "vintage_origins:scavenger"
+  ]
+}
