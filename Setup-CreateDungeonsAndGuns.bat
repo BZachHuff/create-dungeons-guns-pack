@@ -20,14 +20,29 @@ echo   Create Dungeons ^& Guns - Automated Prism Client Setup
 echo ============================================================
 echo.
 
-:: [1/4] Check Prism Launcher & Java
+:: [1/4] Check Prism Launcher & Java (auto-install Prism via winget if missing)
 echo [1/4] Checking Prism Launcher and Java...
-if not exist "%PRISM_DIR%" (
-    echo [ERROR] Prism Launcher folder not found at: %PRISM_DIR%
-    echo Please install and open Prism Launcher once, then re-run this script.
-    pause
-    exit /b 1
+set "PRISM_FOUND=0"
+if exist "%PRISM_DIR%" set "PRISM_FOUND=1"
+if exist "%LOCALAPPDATA%\Programs\PrismLauncher\prismlauncher.exe" set "PRISM_FOUND=1"
+if exist "%ProgramFiles%\PrismLauncher\prismlauncher.exe" set "PRISM_FOUND=1"
+
+if "%PRISM_FOUND%"=="0" (
+    echo Prism Launcher not found. Installing via winget...
+    where winget >nul 2>&1
+    if errorlevel 1 (
+        echo [ERROR] winget is not available. Please install Prism Launcher from https://prismlauncher.org and re-run.
+        pause
+        exit /b 1
+    )
+    winget install --id PrismLauncher.PrismLauncher -e --accept-package-agreements --accept-source-agreements
+    if errorlevel 1 (
+        echo [ERROR] Prism Launcher installation failed. Please install it manually from https://prismlauncher.org.
+        pause
+        exit /b 1
+    )
 )
+if not exist "%PRISM_DIR%\instances" mkdir "%PRISM_DIR%\instances"
 where java >nul 2>&1
 if errorlevel 1 (
     echo [WARN] System Java not found on PATH; Prism's built-in Java will be used when launching.
