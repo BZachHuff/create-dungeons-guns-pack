@@ -93,7 +93,7 @@ powershell -NoProfile -Command ^
   "function WTag([byte]$t,[string]$n,[string]$v){ $bw.Write($t); WStr $n; WStr $v };" ^
   "$bw.Write([byte]10); WStr '';" ^
   "$bw.Write([byte]9); WStr 'servers'; $bw.Write([byte]10);" ^
-  "$list = @(@('Localhost (Same PC)','localhost:25565'), @('Local Server (LAN)','%LAN_IP%:25565'), @('Internet Server','%INTERNET_IP%:25565'));" ^
+  "$list = @(@('Local Server (LAN)','%LAN_IP%:25565'), @('Internet Server','%INTERNET_IP%:25565'));" ^
   "$cnt = $list.Count; $bw.Write([byte](($cnt -shr 24) -band 255)); $bw.Write([byte](($cnt -shr 16) -band 255)); $bw.Write([byte](($cnt -shr 8) -band 255)); $bw.Write([byte]($cnt -band 255));" ^
   "foreach($s in $list){ WTag 8 'name' $s[0]; WTag 8 'ip' $s[1]; $bw.Write([byte]0) };" ^
   "$bw.Write([byte]0);" ^
@@ -103,8 +103,7 @@ echo.
 echo ============================================================
 echo   FINISHED! Setup complete.
 echo   Instance: %INSTANCE_NAME% (8 GB RAM, MC 1.20.1 Forge)
-echo   Pre-added servers: Localhost (localhost:25565)
-echo                      Local LAN (%LAN_IP%:25565)
+echo   Pre-added servers: Local LAN (%LAN_IP%:25565)
 echo                      Internet  (%INTERNET_IP%:25565)
 echo   Open Prism Launcher and click Launch!
 echo ============================================================
