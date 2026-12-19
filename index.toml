@@ -258,6 +258,11 @@ hash = "462711ce0b01972d8c08e2501860015ecc1b0c4df9ffad951de43b4dab393462"
 metafile = true
 
 [[files]]
+file = "mods/appleskin.pw.toml"
+hash = "793693a85f3c87d4e899ee0c58deabc53690bf5a70f17343f28fd5063ce8a1e1"
+metafile = true
+
+[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "4e81241ba2da06f425efc5e09fb6b38470125c1581c39e1310c5843a0b96ec76"
 metafile = true
@@ -269,6 +274,11 @@ hash = "0658aea747cfaea37171ea0794e420c4ac40e638b1d7dec50d196086b80a4cb7"
 [[files]]
 file = "mods/caelus.pw.toml"
 hash = "8a8ea0af79b88d9c192d208aa5be4bacd934e2b92d4721566e2e796eb9761e10"
+metafile = true
+
+[[files]]
+file = "mods/carry-on.pw.toml"
+hash = "a613f5d2df911fea606968bbdb56eebfd05ac02ada846cf0d2e56e72345d9338"
 metafile = true
 
 [[files]]
@@ -336,6 +346,11 @@ hash = "853f2039732e29bee9d6a2654df5b3e7d24c65f4a2e036e80016391d7d7cc7b8"
 metafile = true
 
 [[files]]
+file = "mods/gravestone-mod.pw.toml"
+hash = "df07d5af0d287b944943b65e0b0990dc21fbbad6fee05b9d698a9f62b906ea9c"
+metafile = true
+
+[[files]]
 file = "mods/irons-lib.pw.toml"
 hash = "f4adb30ab53910977c61a32bc9ef0edea00e3e59fee515b7e6a1d955287240e1"
 metafile = true
@@ -343,6 +358,11 @@ metafile = true
 [[files]]
 file = "mods/irons-spells-n-spellbooks.pw.toml"
 hash = "4d43068c11702bb20e40fd2196af5e62d283f0972ebb62251ea6fdf12ab890e5"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "c4f7ed51a3ae247dbc909e59c6d2faf35a8b6989325ff984fed82d1c652be9c3"
 metafile = true
 
 [[files]]
@@ -405,6 +425,11 @@ hash = "6eb583c87172436ffab525d1d808671f4472106632288fcc766aafab8fcb4cde"
 metafile = true
 
 [[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "679fa8f3b49b9ed3fbcb29d6ccdb99bce465faa01f9cec000464ac8d4fbe134f"
+metafile = true
+
+[[files]]
 file = "mods/multipiston-1.20-0.0.47-snapshot.jar"
 hash = "ea41ccf857b3dd9cb7b1128f982fa138f1a62fdb6a4995adbd99eff963d71721"
 
@@ -445,6 +470,11 @@ metafile = true
 [[files]]
 file = "mods/timeless-and-classics-zero.pw.toml"
 hash = "a60c348bff2f7e1214cfb9aae908b5abce7c685827c441eb26902db9531604af"
+metafile = true
+
+[[files]]
+file = "mods/treechop.pw.toml"
+hash = "f156304cd261a234aee02630dc33e8ad6b3a10898d5b0a7069d1a88f9b607813"
 metafile = true
 
 [[files]]
