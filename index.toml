@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "Setup-CreateDungeonsAndGuns.bat"
-hash = "4d60e818a542a3d377017fcafb89b8041addfe082ba267799478a399efe9f8a2"
+hash = "c48ad3602e1833b26b99c3e22de241f079ddea37590dbab86ceb9afb9af1a20d"
 
 [[files]]
 file = "kubejs/README.txt"
@@ -247,6 +247,10 @@ hash = "e5b72954e81d8c7e22aaccbafe37790bd37f204b32dfa9f12f5909d496532db6"
 [[files]]
 file = "kubejs/server_scripts/teams_nametags.js"
 hash = "95164c04859ac3cf6b9ceed6eaee885132fbcb135e538f9583ee6277330d36ae"
+
+[[files]]
+file = "kubejs/server_scripts/wake_alarm.js"
+hash = "6a8d2478f4353cf7593dd48eac767e6b1370b7f8eb06ac5f83326f56bdf355e5"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"
