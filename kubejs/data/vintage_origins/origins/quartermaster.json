@@ -1,0 +1,13 @@
+{
+  "powers": [
+    "vintage_origins:quartermaster_stats",
+    "vintage_origins:quartermaster_mining"
+  ],
+  "icon": {
+    "item": "minecraft:scaffolding"
+  },
+  "order": 8,
+  "impact": 2,
+  "name": "Quartermaster",
+  "description": "Colony and factory builder. +2 Block Reach, +15% Mining Speed, +2 Armor, but -10% Melee Damage."
+}

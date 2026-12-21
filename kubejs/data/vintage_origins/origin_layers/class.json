@@ -11,6 +11,10 @@
     "vintage_origins:delver",
     "vintage_origins:arcanist",
     "vintage_origins:corsair",
-    "vintage_origins:scavenger"
+    "vintage_origins:scavenger",
+    "vintage_origins:quartermaster",
+    "vintage_origins:gunslinger",
+    "vintage_origins:sentinel",
+    "vintage_origins:pathfinder"
   ]
 }

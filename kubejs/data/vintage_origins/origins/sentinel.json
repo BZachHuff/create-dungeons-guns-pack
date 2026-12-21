@@ -1,0 +1,12 @@
+{
+  "powers": [
+    "vintage_origins:sentinel_stats"
+  ],
+  "icon": {
+    "item": "minecraft:shield"
+  },
+  "order": 10,
+  "impact": 3,
+  "name": "Sentinel",
+  "description": "Heavy dungeon tank. +6 Max Health, +3 Armor, +40% Knockback Resistance, but -15% Movement Speed and -10% Attack Speed."
+}

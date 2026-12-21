@@ -98,7 +98,7 @@ hash = "dd4bbc24b6b098ea30c3d7a7254b9fc8ef90ef0f06078bf9a50f71eed7c3eb83"
 
 [[files]]
 file = "kubejs/data/vintage_origins/origin_layers/class.json"
-hash = "7379d6b1884fae08fb5c3f28461f50e7aa3c80c2c21c2cabd9030060e766779a"
+hash = "5d8a61dea8a7ac7dc6b3d98009d74de0fca354a71be9499ab71d0fc5664a08d9"
 
 [[files]]
 file = "kubejs/data/vintage_origins/origins/arcanist.json"
@@ -141,6 +141,10 @@ file = "kubejs/data/vintage_origins/origins/goblin.json"
 hash = "72a052418ee195ae7f72d5c786aebad7c4ba1e32a21c987f8c92251b5ae3deb0"
 
 [[files]]
+file = "kubejs/data/vintage_origins/origins/gunslinger.json"
+hash = "1834d330a748427b152de72eb37d537e084c2c77d061e25828d100ecc980b62a"
+
+[[files]]
 file = "kubejs/data/vintage_origins/origins/halfling.json"
 hash = "620f818b53f51eed3419b94986beb8e3ef3adaeb80a46b905c9db5c2dc022c92"
 
@@ -157,8 +161,20 @@ file = "kubejs/data/vintage_origins/origins/orc.json"
 hash = "49b418a4d02a14d1eb1914835edd089518643a48fb29d387476543ba65178bc7"
 
 [[files]]
+file = "kubejs/data/vintage_origins/origins/pathfinder.json"
+hash = "f1bbe50cbc2a2b5f14e0a14cd564144b1e71fd2b6f3207d30656557fdffcd6f4"
+
+[[files]]
+file = "kubejs/data/vintage_origins/origins/quartermaster.json"
+hash = "84a878d03d8ad059b2383d9fe11239102349e4dfa15431885536b97f64f0139e"
+
+[[files]]
 file = "kubejs/data/vintage_origins/origins/scavenger.json"
 hash = "aff7c386bab2d52996877c9ef693beca44312f62a76fbed0d4cf060ee1550b5e"
+
+[[files]]
+file = "kubejs/data/vintage_origins/origins/sentinel.json"
+hash = "9bb6c7d91c475fc4441a24f84618c09c4fae127ecb0edebde1592de0cde10857"
 
 [[files]]
 file = "kubejs/data/vintage_origins/origins/triton.json"
@@ -217,6 +233,10 @@ file = "kubejs/data/vintage_origins/powers/goblin_stats.json"
 hash = "7c607fc9da32149b2f842b1ab655b8e7ea3813fc23e3f888063b4343fee0906a"
 
 [[files]]
+file = "kubejs/data/vintage_origins/powers/gunslinger_stats.json"
+hash = "1753db57df5e7e74df934f4b69667299dda8e36f6cdd775c08222269dce0216b"
+
+[[files]]
 file = "kubejs/data/vintage_origins/powers/halfling_stats.json"
 hash = "221fc42d45cee862677ca5be110d01a8f50b4966130cc1156034774b09c092f5"
 
@@ -233,8 +253,24 @@ file = "kubejs/data/vintage_origins/powers/orc_stats.json"
 hash = "682199cbb5637383ac55ca61c52ba9c5062a1b968667b27fc0f67bf7b8e6b010"
 
 [[files]]
+file = "kubejs/data/vintage_origins/powers/pathfinder_stats.json"
+hash = "fee7b56a26748c0546709f43f0a56eb224226d9299bcd33765f73958bd179e12"
+
+[[files]]
+file = "kubejs/data/vintage_origins/powers/quartermaster_mining.json"
+hash = "6dbbcb61c620effa57668b4358163502657fca584b3ad005eafb9c9c5c690522"
+
+[[files]]
+file = "kubejs/data/vintage_origins/powers/quartermaster_stats.json"
+hash = "da7342abfe414222d67889b426da73a18c639fae9ed81328e51675950f3ca188"
+
+[[files]]
 file = "kubejs/data/vintage_origins/powers/scavenger_stats.json"
 hash = "58fa411cfb5b60b61156c67b369e76d5ac2499ea11ef81b07a9aab53d979723d"
+
+[[files]]
+file = "kubejs/data/vintage_origins/powers/sentinel_stats.json"
+hash = "b5bf6bac7f5ff0a47750e7b7bab500956423b9a3ffa543004b9f2f5fc061d535"
 
 [[files]]
 file = "kubejs/data/vintage_origins/powers/triton_stats.json"

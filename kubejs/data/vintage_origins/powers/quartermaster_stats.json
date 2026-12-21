@@ -1,0 +1,23 @@
+{
+  "type": "origins:attribute",
+  "modifiers": [
+    {
+      "name": "Quartermaster reach",
+      "attribute": "forge:block_reach",
+      "value": 2.0,
+      "operation": "addition"
+    },
+    {
+      "name": "Quartermaster armor",
+      "attribute": "minecraft:generic.armor",
+      "value": 2.0,
+      "operation": "addition"
+    },
+    {
+      "name": "Quartermaster damage",
+      "attribute": "minecraft:generic.attack_damage",
+      "value": -0.1,
+      "operation": "multiply_base"
+    }
+  ]
+}

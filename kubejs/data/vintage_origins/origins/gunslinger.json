@@ -1,0 +1,12 @@
+{
+  "powers": [
+    "vintage_origins:gunslinger_stats"
+  ],
+  "icon": {
+    "item": "minecraft:crossbow"
+  },
+  "order": 9,
+  "impact": 3,
+  "name": "Gunslinger",
+  "description": "Glass-cannon marksman. +15% Movement Speed and +20% Projectile Damage, but -4 Max Health and -20% Melee Damage."
+}

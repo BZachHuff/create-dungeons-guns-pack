@@ -1,0 +1,12 @@
+{
+  "powers": [
+    "vintage_origins:pathfinder_stats"
+  ],
+  "icon": {
+    "item": "minecraft:compass"
+  },
+  "order": 11,
+  "impact": 2,
+  "name": "Pathfinder",
+  "description": "Mountain and island scout. +20% Movement Speed and 50% reduced fall damage, but -2 Max Health and -10% Melee Damage."
+}

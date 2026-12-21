@@ -1,0 +1,35 @@
+{
+  "type": "origins:attribute",
+  "modifiers": [
+    {
+      "name": "Sentinel health",
+      "attribute": "minecraft:generic.max_health",
+      "value": 6.0,
+      "operation": "addition"
+    },
+    {
+      "name": "Sentinel armor",
+      "attribute": "minecraft:generic.armor",
+      "value": 3.0,
+      "operation": "addition"
+    },
+    {
+      "name": "Sentinel knockback resistance",
+      "attribute": "minecraft:generic.knockback_resistance",
+      "value": 0.4,
+      "operation": "addition"
+    },
+    {
+      "name": "Sentinel speed",
+      "attribute": "minecraft:generic.movement_speed",
+      "value": -0.15,
+      "operation": "multiply_base"
+    },
+    {
+      "name": "Sentinel attack speed",
+      "attribute": "minecraft:generic.attack_speed",
+      "value": -0.1,
+      "operation": "multiply_base"
+    }
+  ]
+}
