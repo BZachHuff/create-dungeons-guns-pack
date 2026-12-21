@@ -1,16 +1,15 @@
 // KubeJS 6 (1.20.1 Forge) - Wake-Up Alarm Clock
 // Plays a 4-beep alarm chime when players wake up from sleeping (night skips to morning).
 
-let lastOverworldTime = -1
+var lastOverworldTime = -1
+var wakeAlarmPitches = [1.5, 2.0, 1.5, 2.0]
 
 LevelEvents.tick(event => {
     if (event.level.dimension != 'minecraft:overworld') return
 
-    const cur = event.level.dayTime() % 24000
-    if (lastOverworldTime >= 12000 && lastOverworldTime < 23900 && cur < 1000) {
-        const pitches = [1.5, 2.0, 1.5, 2.0]
-
-        pitches.forEach((pitch, idx) => {
+    var curTime = event.level.dayTime() % 24000
+    if (lastOverworldTime >= 12000 && lastOverworldTime < 23900 && curTime < 1000) {
+        wakeAlarmPitches.forEach((pitch, idx) => {
             event.server.scheduleInTicks(idx * 4, () => {
                 event.server.players.forEach(p => {
                     event.server.runCommandSilent(
@@ -20,5 +19,5 @@ LevelEvents.tick(event => {
             })
         })
     }
-    lastOverworldTime = cur
+    lastOverworldTime = curTime
 })

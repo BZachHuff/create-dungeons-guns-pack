@@ -59,18 +59,18 @@ ItemEvents.rightClicked('kubejs:cantrip_light', event => {
 })
 
 ServerEvents.tick(event => {
-    const tick = event.server.tickCount
+    var tick = event.server.tickCount
     if (tick % 5 !== 0) return
 
-    for (const uuid of Object.keys(activeMageLights)) {
-        const state = activeMageLights[uuid]
-        const player = event.server.players.find(pl => pl.uuid.toString() === uuid)
+    for (var uuid of Object.keys(activeMageLights)) {
+        var state = activeMageLights[uuid]
+        var player = event.server.players.find(pl => pl.uuid.toString() === uuid)
 
-        const clearOldLight = () => {
+        var clearOldLight = () => {
             if (state.lastPos && state.lastDim) {
-                const oldLvl = event.server.getLevel(state.lastDim)
+                var oldLvl = event.server.getLevel(state.lastDim)
                 if (oldLvl) {
-                    const oldBlk = oldLvl.getBlock(state.lastPos)
+                    var oldBlk = oldLvl.getBlock(state.lastPos)
                     if (oldBlk.id == 'minecraft:light') {
                         oldBlk.set('minecraft:air')
                     }
@@ -85,10 +85,10 @@ ServerEvents.tick(event => {
             continue
         }
 
-        const lvl = player.level
-        const dimId = lvl.dimension.toString()
-        const headPos = player.blockPosition().above(2)
-        const targetPos = lvl.getBlock(headPos).id == 'minecraft:air' ? headPos : player.blockPosition().above(1)
+        var lvl = player.level
+        var dimId = lvl.dimension.toString()
+        var headPos = player.blockPosition().above(2)
+        var targetPos = lvl.getBlock(headPos).id == 'minecraft:air' ? headPos : player.blockPosition().above(1)
 
         if (!state.lastPos || state.lastDim !== dimId || !state.lastPos.equals(targetPos)) {
             clearOldLight()
@@ -106,8 +106,8 @@ ServerEvents.tick(event => {
 
         // Once per second: attract nearby idle monsters within 24 blocks
         if (tick % 20 === 0) {
-            const box = player.boundingBox.inflate(24)
-            const mobs = lvl.getEntitiesOfClass(Monster, box)
+            var box = player.boundingBox.inflate(24)
+            var mobs = lvl.getEntitiesOfClass(Monster, box)
             mobs.forEach(m => {
                 if (!m.target) {
                     m.setTarget(player)
