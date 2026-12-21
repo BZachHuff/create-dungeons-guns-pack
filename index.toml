@@ -257,6 +257,10 @@ file = "kubejs/server_scripts/progression.js"
 hash = "e5b72954e81d8c7e22aaccbafe37790bd37f204b32dfa9f12f5909d496532db6"
 
 [[files]]
+file = "kubejs/server_scripts/smart_double_chest.js"
+hash = "3c1b904d56bcd16ad69e86c6e6b53bb1e1d1b5925540be9af05e798989566ca0"
+
+[[files]]
 file = "kubejs/server_scripts/teams_nametags.js"
 hash = "95164c04859ac3cf6b9ceed6eaee885132fbcb135e538f9583ee6277330d36ae"
 
