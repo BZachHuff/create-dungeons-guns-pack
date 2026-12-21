@@ -1,14 +1,16 @@
 // KubeJS 6 (1.20.1 Forge) - Sleep Counter ("Who's sleeping?")
-// Announces when a player enters bed and shows X/Y Overworld players sleeping.
+// Announces once when a player enters bed (with a 30s per-player cooldown to prevent spam).
 
-var sleepingSet = new Set()
+var sleepingMap = {}
+var lastSleepAnnounce = {}
 
 ServerEvents.tick(event => {
-    if (event.server.tickCount % 10 !== 0) return
+    var tick = event.server.tickCount
+    if (tick % 10 !== 0) return
 
     var overworldPlayers = event.server.players.filter(p => p.level.dimension == 'minecraft:overworld')
     if (overworldPlayers.length === 0) {
-        sleepingSet.clear()
+        sleepingMap = {}
         return
     }
 
@@ -17,14 +19,18 @@ ServerEvents.tick(event => {
 
     overworldPlayers.forEach(p => {
         var id = p.uuid.toString()
-        if (p.sleeping) {
+        var isAsleep = p.isSleeping()
+        if (isAsleep) {
             currentSleepingCount++
-            if (!sleepingSet.has(id)) {
-                sleepingSet.add(id)
-                newlySleeping = p.username
+            if (!sleepingMap[id]) {
+                sleepingMap[id] = true
+                if (!lastSleepAnnounce[id] || (tick - lastSleepAnnounce[id] >= 600)) {
+                    lastSleepAnnounce[id] = tick
+                    newlySleeping = p.username
+                }
             }
         } else {
-            sleepingSet.delete(id)
+            delete sleepingMap[id]
         }
     })
 
@@ -35,5 +41,7 @@ ServerEvents.tick(event => {
 })
 
 PlayerEvents.loggedOut(event => {
-    sleepingSet.delete(event.player.uuid.toString())
+    var id = event.player.uuid.toString()
+    delete sleepingMap[id]
+    delete lastSleepAnnounce[id]
 })
