@@ -444,6 +444,11 @@ hash = "4d43068c11702bb20e40fd2196af5e62d283f0972ebb62251ea6fdf12ab890e5"
 metafile = true
 
 [[files]]
+file = "mods/isskjs.pw.toml"
+hash = "1e8e691915b013a46a67081f28014cbcbd6c54e8829f7f1b62360ce30e0b46a7"
+metafile = true
+
+[[files]]
 file = "mods/jade.pw.toml"
 hash = "c4f7ed51a3ae247dbc909e59c6d2faf35a8b6989325ff984fed82d1c652be9c3"
 metafile = true
@@ -466,6 +471,11 @@ metafile = true
 [[files]]
 file = "mods/kubejs-create.pw.toml"
 hash = "e9ea701c9fc9bb54d1bd3b6998403a229f896449c0d15b5df23dc46e20ac5092"
+metafile = true
+
+[[files]]
+file = "mods/kubejs-delight.pw.toml"
+hash = "2dd00adccc456cc5e30549f0645c14721fdc832a372d93adc165bf440b6d4b84"
 metafile = true
 
 [[files]]
@@ -508,6 +518,11 @@ hash = "6eb583c87172436ffab525d1d808671f4472106632288fcc766aafab8fcb4cde"
 metafile = true
 
 [[files]]
+file = "mods/morejs.pw.toml"
+hash = "fc6c3ef7784d2da83201a262e90dfa01c4cd5cf1e65ec3fd68e8662572c90e88"
+metafile = true
+
+[[files]]
 file = "mods/mouse-tweaks.pw.toml"
 hash = "679fa8f3b49b9ed3fbcb29d6ccdb99bce465faa01f9cec000464ac8d4fbe134f"
 metafile = true
@@ -529,6 +544,11 @@ metafile = true
 [[files]]
 file = "mods/playeranimator.pw.toml"
 hash = "765987a78e5d8c782d0da2de99998b43b5907d6c41347d3804045ad109e4a586"
+metafile = true
+
+[[files]]
+file = "mods/ponder-kjs.pw.toml"
+hash = "283faf9566f71aad6e8fdb646bb7b42678c05b102acc2ce9e75fe1ec665ad378"
 metafile = true
 
 [[files]]

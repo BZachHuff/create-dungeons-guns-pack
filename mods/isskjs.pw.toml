@@ -1,0 +1,13 @@
+name = "KubeJS Iron's Spells"
+filename = "irons_spells_js-1.20.1-6.5-3.16-r3-release.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XLsvc8Ld/versions/tW0HiAWr/irons_spells_js-1.20.1-6.5-3.16-r3-release.jar"
+hash-format = "sha512"
+hash = "24bda06eecafad150a80b8492a49aa462ff06fcc717f839ffce716e054bc1b8e9461eb7501210f998456a5ce390c3203acd710f6567783f127f1633094fc536c"
+
+[update]
+[update.modrinth]
+mod-id = "XLsvc8Ld"
+version = "tW0HiAWr"
