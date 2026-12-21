@@ -257,6 +257,10 @@ file = "kubejs/server_scripts/progression.js"
 hash = "e5b72954e81d8c7e22aaccbafe37790bd37f204b32dfa9f12f5909d496532db6"
 
 [[files]]
+file = "kubejs/server_scripts/sleep_counter.js"
+hash = "7cf43fe77b4b7373aa7305e75839e3e65f033d38056a18836ecdd0af417015a5"
+
+[[files]]
 file = "kubejs/server_scripts/smart_double_chest.js"
 hash = "3c1b904d56bcd16ad69e86c6e6b53bb1e1d1b5925540be9af05e798989566ca0"
 
@@ -275,6 +279,10 @@ hash = "ef87e845dc8d3a70bca6fe32e560ae337a4ee487b948264deb83adfccd8dc2da"
 [[files]]
 file = "kubejs/startup_scripts/main.js"
 hash = "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe"
+
+[[files]]
+file = "kubejs/startup_scripts/no_farmland_trample.js"
+hash = "ed5201c1b87d14f19f9652510b58a87a3e27f6cad50b9d1a96e67503dd441084"
 
 [[files]]
 file = "mods/antique-atlas-4.pw.toml"
