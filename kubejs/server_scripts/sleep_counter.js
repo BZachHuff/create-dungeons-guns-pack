@@ -4,10 +4,9 @@
 const sleepingSet = new Set()
 
 ServerEvents.tick(event => {
-    const srv = event.server
-    if (srv.tickCount % 10 !== 0) return
+    if (event.server.tickCount % 10 !== 0) return
 
-    const overworldPlayers = srv.players.filter(p => p.level.dimension == 'minecraft:overworld')
+    const overworldPlayers = event.server.players.filter(p => p.level.dimension == 'minecraft:overworld')
     if (overworldPlayers.length === 0) {
         sleepingSet.clear()
         return

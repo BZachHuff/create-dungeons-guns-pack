@@ -59,17 +59,16 @@ ItemEvents.rightClicked('kubejs:cantrip_light', event => {
 })
 
 ServerEvents.tick(event => {
-    const srv = event.server
-    const tick = srv.tickCount
+    const tick = event.server.tickCount
     if (tick % 5 !== 0) return
 
     for (const uuid of Object.keys(activeMageLights)) {
         const state = activeMageLights[uuid]
-        const player = srv.players.find(pl => pl.uuid.toString() === uuid)
+        const player = event.server.players.find(pl => pl.uuid.toString() === uuid)
 
         const clearOldLight = () => {
             if (state.lastPos && state.lastDim) {
-                const oldLvl = srv.getLevel(state.lastDim)
+                const oldLvl = event.server.getLevel(state.lastDim)
                 if (oldLvl) {
                     const oldBlk = oldLvl.getBlock(state.lastPos)
                     if (oldBlk.id == 'minecraft:light') {
@@ -101,7 +100,7 @@ ServerEvents.tick(event => {
         }
 
         // Visual floating wisp particle above player's head
-        srv.runCommandSilent(
+        event.server.runCommandSilent(
             `particle minecraft:end_rod ${player.x} ${player.y + 2.15} ${player.z} 0.08 0.08 0.08 0.005 1`
         )
 

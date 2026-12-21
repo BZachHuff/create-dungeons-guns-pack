@@ -278,7 +278,7 @@ hash = "562fa5c44994e11f28d7a081dfd9a5e26ef2b06af7dadb95973699d3ba95df23"
 
 [[files]]
 file = "kubejs/server_scripts/cantrips.js"
-hash = "891109779cb28697f043fc6a6998f3852d856e64e3b79315ac9b0a3db556bda7"
+hash = "a70e0384baa4c807b0ee21185645052535f9771289832d045e68ea6a04d466e8"
 
 [[files]]
 file = "kubejs/server_scripts/easy_harvest.js"
@@ -294,7 +294,7 @@ hash = "e5b72954e81d8c7e22aaccbafe37790bd37f204b32dfa9f12f5909d496532db6"
 
 [[files]]
 file = "kubejs/server_scripts/sleep_counter.js"
-hash = "7cf43fe77b4b7373aa7305e75839e3e65f033d38056a18836ecdd0af417015a5"
+hash = "457eb4626ef0e0931d6e1b4cf0fd433a53b641d152f02a0241b676f86a8f502c"
 
 [[files]]
 file = "kubejs/server_scripts/smart_double_chest.js"
@@ -306,7 +306,7 @@ hash = "95164c04859ac3cf6b9ceed6eaee885132fbcb135e538f9583ee6277330d36ae"
 
 [[files]]
 file = "kubejs/server_scripts/wake_alarm.js"
-hash = "757b8db68cf4a7f8089e4fd4cf692a40cae6b26e865cef3796293f0b8b4bc163"
+hash = "b9c7ccb593622cf73792acd771cddad7acb641b28117516af3239bc3574b9524"
 
 [[files]]
 file = "kubejs/startup_scripts/cantrips.js"
