@@ -237,6 +237,10 @@ file = "kubejs/data/vintage_origins/powers/triton_stats.json"
 hash = "562fa5c44994e11f28d7a081dfd9a5e26ef2b06af7dadb95973699d3ba95df23"
 
 [[files]]
+file = "kubejs/server_scripts/cantrips.js"
+hash = "891109779cb28697f043fc6a6998f3852d856e64e3b79315ac9b0a3db556bda7"
+
+[[files]]
 file = "kubejs/server_scripts/easy_harvest.js"
 hash = "9e3930b827d591a96e278061765f06cf78b4708993718cb327e5553cc1d41089"
 
@@ -255,6 +259,10 @@ hash = "95164c04859ac3cf6b9ceed6eaee885132fbcb135e538f9583ee6277330d36ae"
 [[files]]
 file = "kubejs/server_scripts/wake_alarm.js"
 hash = "757b8db68cf4a7f8089e4fd4cf692a40cae6b26e865cef3796293f0b8b4bc163"
+
+[[files]]
+file = "kubejs/startup_scripts/cantrips.js"
+hash = "5ba02d3edbaf6cdeefc8330c4a51cba3b3e7489a07611b44e9154d59ca7ba93b"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"
@@ -300,6 +308,11 @@ hash = "c62b1c1c88c41c789642ea71e2577569a923da00f88d415b9677214ad09f89e7"
 metafile = true
 
 [[files]]
+file = "mods/create-central-kitchen.pw.toml"
+hash = "674b1efa0d61bd1f422ed674cb8196d06150dc1b79f4e0c4096ddee800b31176"
+metafile = true
+
+[[files]]
 file = "mods/create-clockwork.pw.toml"
 hash = "55742f9188bb01ca16ba59c097bf30d6bc235cfe81263f6b1aa4780ecb6343d8"
 metafile = true
@@ -339,6 +352,11 @@ hash = "2fce888b06f67957af82cb0a4fcba9697e8ba79e735163fd1838c6903a70f52c"
 metafile = true
 
 [[files]]
+file = "mods/farmers-delight.pw.toml"
+hash = "c83385838fbf5cdd40684e5f6d4b7bcc2126de4abca229a60b7063e57a5a4615"
+metafile = true
+
+[[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "902bac905b93271f02bd0951a22bac06a3da24f5c237fcaeb469e14a7679e508"
 metafile = true
@@ -356,6 +374,11 @@ metafile = true
 [[files]]
 file = "mods/gravestone-mod.pw.toml"
 hash = "df07d5af0d287b944943b65e0b0990dc21fbbad6fee05b9d698a9f62b906ea9c"
+metafile = true
+
+[[files]]
+file = "mods/inventory-tweaks-refoxed.pw.toml"
+hash = "dc6f321ebe3d5c3dad851d7b10ca049bc9664ba80c53b57748a2bc5aed4d08af"
 metafile = true
 
 [[files]]
@@ -442,6 +465,11 @@ file = "mods/multipiston-1.20-0.0.47-snapshot.jar"
 hash = "ea41ccf857b3dd9cb7b1128f982fa138f1a62fdb6a4995adbd99eff963d71721"
 
 [[files]]
+file = "mods/oceans-delight.pw.toml"
+hash = "7f5a7cc6134e81f6f9411e353d5f92bee50fba2edfbc738b1fb3732a54cf51ba"
+metafile = true
+
+[[files]]
 file = "mods/origins-forge.pw.toml"
 hash = "736d3d09ea2fb87f8477f72d81a1f17b8ba6ad61a9cee9c122a37b2ccbdd62c9"
 metafile = true
@@ -452,6 +480,11 @@ hash = "765987a78e5d8c782d0da2de99998b43b5907d6c41347d3804045ad109e4a586"
 metafile = true
 
 [[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "26569e19bf9fb02bf38c8870b65158912d2bc024a6d78af3647257c7f8fe50d1"
+metafile = true
+
+[[files]]
 file = "mods/rhino.pw.toml"
 hash = "5b92406160d9ea8a61ddf111caaecb7f6283678e2c40b08b72dce3eeaf20dc96"
 metafile = true
@@ -459,6 +492,26 @@ metafile = true
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
 hash = "9869dd37811db66dd0ce07ff723c6e35e4fd855906b34af2b5cd2c13b21d1f5e"
+metafile = true
+
+[[files]]
+file = "mods/slice-and-dice.pw.toml"
+hash = "f49c7302f7a044aae67740fac3a7558ca2f26b3a89a69a3940d516a40e3b75b7"
+metafile = true
+
+[[files]]
+file = "mods/some-assembly-required.pw.toml"
+hash = "e64d9a8c1c658aa4cf6279bc164ea8b68f14305e13320a85694075d83d9a1279"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-backpacks.pw.toml"
+hash = "86a8342a11a6d7a0d5333ea6a2c80ff3d6aafc61ac4c950ba8313f950f74bf42"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-core.pw.toml"
+hash = "ae247a0656b6a4d562fa7b829497b3530ff9d72b1e72eccdebb91c54e26ba46e"
 metafile = true
 
 [[files]]
@@ -488,6 +541,11 @@ metafile = true
 [[files]]
 file = "mods/valkyrien-skies.pw.toml"
 hash = "380bacc16e7736fc791bfd34ab38684d69642a93b80da0543cd06b7cee8a36d0"
+metafile = true
+
+[[files]]
+file = "mods/visual-workbench.pw.toml"
+hash = "873f24b47799ee61989b4d381e4cfab62c2735d2e3b6c940d18747f8ef1645ca"
 metafile = true
 
 [[files]]
