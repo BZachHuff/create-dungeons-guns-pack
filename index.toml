@@ -9,6 +9,10 @@ file = "kubejs/README.txt"
 hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
+file = "kubejs/client_scripts/cantrips_tooltips.js"
+hash = "40b61bf4fb99077b2a714954e9e605a79bf89af99dc199965e36eaf3e1bf7359"
+
+[[files]]
 file = "kubejs/config/common.json"
 hash = "e00a67922942660d77c213379b5128a46c5abc894178b0be04006d325ff5f6b3"
 
@@ -262,7 +266,7 @@ hash = "757b8db68cf4a7f8089e4fd4cf692a40cae6b26e865cef3796293f0b8b4bc163"
 
 [[files]]
 file = "kubejs/startup_scripts/cantrips.js"
-hash = "5ba02d3edbaf6cdeefc8330c4a51cba3b3e7489a07611b44e9154d59ca7ba93b"
+hash = "ef87e845dc8d3a70bca6fe32e560ae337a4ee487b948264deb83adfccd8dc2da"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"

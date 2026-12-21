@@ -1,34 +1,38 @@
-// KubeJS 6 (1.20.1 Forge) - Custom Utility Cantrip Items
-// Staged in kubejs_pending/ until next server + client restart.
+// KubeJS 6 (1.20.1 Forge) - Custom Utility Cantrip Items (Sparkling Colored Paper)
 
 StartupEvents.registry('item', event => {
     event.create('cantrip_light')
         .displayName('Cantrip: Mage Light')
         .maxStackSize(1)
-        .texture('minecraft:item/glowstone_dust')
+        .texture('minecraft:item/paper')
+        .color(0, 0xFFE066)
         .glow(true)
 
     event.create('cantrip_featherstep')
         .displayName('Cantrip: Featherstep')
         .maxStackSize(1)
-        .texture('minecraft:item/feather')
+        .texture('minecraft:item/paper')
+        .color(0, 0x7CE8FF)
         .glow(true)
 
     event.create('cantrip_spark')
         .displayName('Cantrip: Spark')
         .maxStackSize(1)
-        .texture('minecraft:item/blaze_powder')
+        .texture('minecraft:item/paper')
+        .color(0, 0xFF6B35)
         .glow(true)
 
     event.create('cantrip_prestidigitation')
         .displayName('Cantrip: Prestidigitation')
         .maxStackSize(1)
-        .texture('minecraft:item/prismarine_crystals')
+        .texture('minecraft:item/paper')
+        .color(0, 0x5CE6B8)
         .glow(true)
 
     event.create('cantrip_purify')
         .displayName('Cantrip: Purify')
         .maxStackSize(1)
-        .texture('minecraft:item/amethyst_shard')
+        .texture('minecraft:item/paper')
+        .color(0, 0xC77DFF)
         .glow(true)
 })
