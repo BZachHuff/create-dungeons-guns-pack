@@ -9,13 +9,13 @@ LevelEvents.tick(event => {
 
     const cur = event.level.dayTime() % 24000
     if (lastOverworldTime >= 12000 && lastOverworldTime < 23900 && cur < 1000) {
-        const server = event.server
+        const srv = event.server
         const pitches = [1.5, 2.0, 1.5, 2.0]
 
         pitches.forEach((pitch, idx) => {
-            server.scheduleInTicks(idx * 4, () => {
-                server.players.forEach(p => {
-                    server.runCommandSilent(
+            srv.scheduleInTicks(idx * 4, () => {
+                srv.players.forEach(p => {
+                    srv.runCommandSilent(
                         `playsound minecraft:block.note_block.bell master ${p.username} ${p.x} ${p.y} ${p.z} 1.0 ${pitch}`
                     )
                 })

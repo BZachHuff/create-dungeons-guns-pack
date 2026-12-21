@@ -237,6 +237,10 @@ file = "kubejs/data/vintage_origins/powers/triton_stats.json"
 hash = "562fa5c44994e11f28d7a081dfd9a5e26ef2b06af7dadb95973699d3ba95df23"
 
 [[files]]
+file = "kubejs/server_scripts/easy_harvest.js"
+hash = "9e3930b827d591a96e278061765f06cf78b4708993718cb327e5553cc1d41089"
+
+[[files]]
 file = "kubejs/server_scripts/loot_magic_gate.js"
 hash = "3bcb262239618333db1495dfc7d72e6d66f19115c330e998da7760ddb3c6ce59"
 
@@ -250,7 +254,7 @@ hash = "95164c04859ac3cf6b9ceed6eaee885132fbcb135e538f9583ee6277330d36ae"
 
 [[files]]
 file = "kubejs/server_scripts/wake_alarm.js"
-hash = "6a8d2478f4353cf7593dd48eac767e6b1370b7f8eb06ac5f83326f56bdf355e5"
+hash = "757b8db68cf4a7f8089e4fd4cf692a40cae6b26e865cef3796293f0b8b4bc163"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"
