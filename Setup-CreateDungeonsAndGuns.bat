@@ -10,7 +10,7 @@ set "LAN_IP=192.168.1.48"
 set "INTERNET_IP=75.185.204.43"
 :: ============================================================================
 
-set "INSTANCE_NAME=Create Dungeons & Guns"
+set "INSTANCE_NAME=Create Dungeons and Guns"
 set "PRISM_DIR=%APPDATA%\PrismLauncher"
 set "INST_DIR=%PRISM_DIR%\instances\%INSTANCE_NAME%"
 set "MC_DIR=%INST_DIR%\.minecraft"
@@ -52,31 +52,11 @@ if errorlevel 1 (
 echo [2/4] Creating Prism Launcher instance "%INSTANCE_NAME%"...
 if not exist "%MC_DIR%" mkdir "%MC_DIR%"
 
-(
-echo [General]
-echo ConfigVersion=1.3
-echo InstanceType=OneSix
-echo name=%INSTANCE_NAME%
-echo iconKey=default
-echo AutomaticJava=true
-echo OverrideMemory=true
-echo MinMemAlloc=4096
-echo MaxMemAlloc=8192
-echo OverrideCommands=true
-echo PreLaunchCommand="$INST_JAVA" -jar packwiz-installer-bootstrap.jar %PACK_URL%
-echo JvmArgs=-XX:+UseG1GC -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M
-) > "%INST_DIR%\instance.cfg"
-
-(
-echo {
-echo     "components": [
-echo         { "cachedName": "LWJGL 3", "cachedVersion": "3.3.1", "cachedVolatile": true, "dependencyOnly": true, "uid": "org.lwjgl3", "version": "3.3.1" },
-echo         { "cachedName": "Minecraft", "cachedRequires": [ { "suggests": "3.3.1", "uid": "org.lwjgl3" } ], "cachedVersion": "1.20.1", "important": true, "uid": "net.minecraft", "version": "1.20.1" },
-echo         { "cachedName": "Forge", "cachedRequires": [ { "equals": "1.20.1", "uid": "net.minecraft" } ], "cachedVersion": "47.4.32", "uid": "net.minecraftforge", "version": "47.4.32" }
-echo     ],
-echo     "formatVersion": 1
-echo }
-) > "%INST_DIR%\mmc-pack.json"
+powershell -NoProfile -Command ^
+  "$cfg = @('[General]','ConfigVersion=1.3','InstanceType=OneSix','name=%INSTANCE_NAME%','iconKey=default','AutomaticJava=true','OverrideMemory=true','MinMemAlloc=4096','MaxMemAlloc=8192','OverrideCommands=true','PreLaunchCommand=\"$INST_JAVA\" -jar packwiz-installer-bootstrap.jar %PACK_URL%','JvmArgs=-XX:+UseG1GC -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M') -join \"`r`n\";" ^
+  "[IO.File]::WriteAllText('%INST_DIR%\instance.cfg', $cfg);" ^
+  "$mmc = '{\"components\":[{\"cachedName\":\"LWJGL 3\",\"cachedVersion\":\"3.3.1\",\"cachedVolatile\":true,\"dependencyOnly\":true,\"uid\":\"org.lwjgl3\",\"version\":\"3.3.1\"},{\"cachedName\":\"Minecraft\",\"cachedRequires\":[{\"suggests\":\"3.3.1\",\"uid\":\"org.lwjgl3\"}],\"cachedVersion\":\"1.20.1\",\"important\":true,\"uid\":\"net.minecraft\",\"version\":\"1.20.1\"},{\"cachedName\":\"Forge\",\"cachedRequires\":[{\"equals\":\"1.20.1\",\"uid\":\"net.minecraft\"}],\"cachedVersion\":\"47.4.32\",\"uid\":\"net.minecraftforge\",\"version\":\"47.4.32\"}],\"formatVersion\":1}';" ^
+  "[IO.File]::WriteAllText('%INST_DIR%\mmc-pack.json', $mmc)"
 
 :: [3/4] Download packwiz-installer-bootstrap.jar and sync mods if PACK_URL is set
 echo [3/4] Downloading packwiz-installer-bootstrap.jar...
