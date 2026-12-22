@@ -1,0 +1,2 @@
+# Prevent Git from converting LF <-> CRLF so packwiz index.toml hashes always match GitHub raw bytes
+* -text

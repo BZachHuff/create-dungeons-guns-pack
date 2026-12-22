@@ -18,7 +18,7 @@ hash = "e00a67922942660d77c213379b5128a46c5abc894178b0be04006d325ff5f6b3"
 
 [[files]]
 file = "kubejs/config/common.properties"
-hash = "37ab223e0f7bd3c3fbf55893e53e8405e3601ef87a4aa982d92db9eb424a1c28"
+hash = "ec685cad7b0e2222f78d0e7f8854e1c0cfdd3f7878a6f10450e002240d2559d6"
 
 [[files]]
 file = "kubejs/config/web_server.json"
@@ -26,67 +26,67 @@ hash = "66f7aabf186fa5aaa873aefa7358f2e5734b1ac75e1d916c32c070779ffb4ded"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/worldgen/structure_set/major_structures.json"
-hash = "99da54e86a5ab2a29bdb2c37c9d5b178a74642be65c9a6de172893a20db4901b"
+hash = "f9dd00aa31c999dc262e73778906210862e4181f6773e36253ad8ec8a02cd92e"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/worldgen/structure_set/minor_structures.json"
-hash = "7092d08194e87d36b9a5f83c6145fe94bdbfdbb8c13d74e5c514480233d92a4a"
+hash = "8eeed632297fae2c51e7af644c536a1267baafc58213b2f6fee546f1c60acf80"
 
 [[files]]
 file = "kubejs/data/irons_spellbooks/worldgen/structure_set/ancient_battleground.json"
-hash = "5c5fc95d787152a169738e358f270da9a4df6f2ae34df05b286f6833e5f5dff7"
+hash = "4e990b4980ee9f82b65141676a597bb4e7a70cb28b906e89e9f8a19e87ef49f4"
 
 [[files]]
 file = "kubejs/data/irons_spellbooks/worldgen/structure_set/catacombs.json"
-hash = "b02873474209f35fb80e95fa778cb107c5765882627e89c0ded0cafa1b4abd71"
+hash = "bbb52740f9f20688c02f4054fcb6f502d81b217507d5228d96c30b8d02cc6e1c"
 
 [[files]]
 file = "kubejs/data/irons_spellbooks/worldgen/structure_set/citadel.json"
-hash = "3d14f87dcb0dd8e01eb9402e81c6b6bcbb67b5ed34a56200c522bf4b0738e805"
+hash = "8b5bf0a199d6e5807df1ed005ea75deb81e39fb70116beefe63a9ce023aa099a"
 
 [[files]]
 file = "kubejs/data/irons_spellbooks/worldgen/structure_set/evoker_fort.json"
-hash = "65a394d842a86d7df7b12f54901dca6e6f8c32dfb2d7d49b8c369028580e86b7"
+hash = "2ad5bc153b116e4105d2865a5829cc5532c2d7384540a388fe5f11e700cb9bba"
 
 [[files]]
 file = "kubejs/data/irons_spellbooks/worldgen/structure_set/ice_spider_den.json"
-hash = "fda8671f3540eba194dfa2e105130ebd5ba69350c508654d3a96d9131b96672b"
+hash = "46e0f5ca5ee1225a2d74da4e6cc56a97e6921a68202bb764687d560d6e7cbda7"
 
 [[files]]
 file = "kubejs/data/irons_spellbooks/worldgen/structure_set/impaled_icebreaker.json"
-hash = "46924f4757f19a4a703e5e1948e991687efbe486335b2dbf66d7af21ca87c54e"
+hash = "3600293354a4bf6811bf8652b99ec9c2c0a90a2886b10c5907a86714099e622d"
 
 [[files]]
 file = "kubejs/data/irons_spellbooks/worldgen/structure_set/mangrove_hut.json"
-hash = "aa40489b781f7e89fd3ba7694c44e0b24b42b5c17f7a59d1eba31828a29d4eba"
+hash = "c7b549eadb905f2ccd3cdb93932c70f044b07b9a1590dae7553eed1f13ad4221"
 
 [[files]]
 file = "kubejs/data/irons_spellbooks/worldgen/structure_set/mountain_tower.json"
-hash = "e1d0cd743347547c6c5ef4980574c46388fc70dd1177da265ddfc8fcd4ef94c0"
+hash = "6599009d01f06dd6f8430b0b9254143250754e6357670180dee4ee8b61b17b9a"
 
 [[files]]
 file = "kubejs/data/irons_spellbooks/worldgen/structure_set/pyromancer_tower.json"
-hash = "9dfc53a832b4f7d5494368342805c2df89aaf990c2b397fb6abbfdfcb44516ea"
+hash = "e342bead9c1d5ab7e7337d2de269459c85a4417c08a541ae99a1795c5fe73400"
 
 [[files]]
 file = "kubejs/data/minecolonies/worldgen/structure_set/amazon_camp.json"
-hash = "768b76c2be3c398ce5ef58c4591e24211379d253a49915fe26696d27591b2bef"
+hash = "d59658a32ce7665f3e509de1b07133b1d9c9ad26031c774266213c7daa627431"
 
 [[files]]
 file = "kubejs/data/minecolonies/worldgen/structure_set/barbarian_camp.json"
-hash = "59ecd5edd31a8b745c4cfa5ce14df6a94a774a70ca9c9113f267abe2876e40e3"
+hash = "fff80165a6620283a0034784eb4bcf22bfa849708729f41deb5e4fb0df3da1e1"
 
 [[files]]
 file = "kubejs/data/minecolonies/worldgen/structure_set/desert_camp.json"
-hash = "9d22d9c35bb8f172025bccb7b12805722e52d8c72b19fa2ee38f8582e043dea5"
+hash = "cfa59140168172785eda2bb939b318ca88959dafcc903d8657c79ba113f380b4"
 
 [[files]]
 file = "kubejs/data/minecolonies/worldgen/structure_set/empty_colony.json"
-hash = "3a4eb4875f7c99bb61bc28a90513e89a31572c11ee449e71304d49f3333e5449"
+hash = "84ec55a422ac040b9fed01af6ad83549d674799dc41b994b8c9a953ef64f8206"
 
 [[files]]
 file = "kubejs/data/minecolonies/worldgen/structure_set/ship.json"
-hash = "9358b3f3ee992539936bf044e1af02784b7e80e53d7883849b7bad2702c30cf1"
+hash = "09063213ce1d17fc3555d417021df8033beb00747bf2682ae724f51e00cb8caf"
 
 [[files]]
 file = "kubejs/data/minecraft/worldgen/structure_set/villages.json"
