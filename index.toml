@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "Setup-CreateDungeonsAndGuns.bat"
-hash = "c48ad3602e1833b26b99c3e22de241f079ddea37590dbab86ceb9afb9af1a20d"
+hash = "8e9b0afc1a133b7f3ecb944460289b0ff8f4b17b8ab3d6eeda12d32784f4d6f6"
 
 [[files]]
 file = "kubejs/README.txt"
@@ -279,6 +279,10 @@ hash = "562fa5c44994e11f28d7a081dfd9a5e26ef2b06af7dadb95973699d3ba95df23"
 [[files]]
 file = "kubejs/server_scripts/cantrips.js"
 hash = "f5f7ef840077f3d884293a8375942ae3454a2472807105fa44e0f9af12c12688"
+
+[[files]]
+file = "kubejs/server_scripts/day_night_length.js"
+hash = "8e46f30ca8e983de8454f19ec2004df3330b1188352f57f319e28e33c0a493f7"
 
 [[files]]
 file = "kubejs/server_scripts/easy_harvest.js"
