@@ -13,6 +13,10 @@ file = "kubejs/client_scripts/cantrips_tooltips.js"
 hash = "40b61bf4fb99077b2a714954e9e605a79bf89af99dc199965e36eaf3e1bf7359"
 
 [[files]]
+file = "kubejs/client_scripts/compass_hud.js"
+hash = "7ba38f773a6bde3d812cd05c9b0137b4ba3cac07bf4a05bac17bcc1e9fd6286b"
+
+[[files]]
 file = "kubejs/config/common.json"
 hash = "e00a67922942660d77c213379b5128a46c5abc894178b0be04006d325ff5f6b3"
 
