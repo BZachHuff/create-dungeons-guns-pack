@@ -53,7 +53,7 @@ echo [2/4] Creating Prism Launcher instance "%INSTANCE_NAME%"...
 if not exist "%MC_DIR%" mkdir "%MC_DIR%"
 
 powershell -NoProfile -Command ^
-  "$q = [char]34; $cfg = @('[General]','ConfigVersion=1.3','InstanceType=OneSix','name=%INSTANCE_NAME%','iconKey=default','AutomaticJava=true','OverrideMemory=true','MinMemAlloc=4096','MaxMemAlloc=8192','OverrideCommands=true',('PreLaunchCommand=' + $q + '$INST_JAVA' + $q + ' -jar packwiz-installer-bootstrap.jar %PACK_URL%'),'JvmArgs=-XX:+UseG1GC -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M') -join \"`r`n\";" ^
+  "$q = [char]34; $bs = [char]92; $pre = 'PreLaunchCommand=' + $q + $bs + $q + '$INST_JAVA' + $bs + $q + ' -jar packwiz-installer-bootstrap.jar %PACK_URL%' + $q; $cfg = @('[General]','ConfigVersion=1.3','InstanceType=OneSix','name=%INSTANCE_NAME%','iconKey=default','AutomaticJava=true','OverrideMemory=true','MinMemAlloc=4096','MaxMemAlloc=8192','OverrideCommands=true',$pre,'JvmArgs=-XX:+UseG1GC -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M') -join \"`r`n\";" ^
   "[IO.File]::WriteAllText('%INST_DIR%\instance.cfg', $cfg);" ^
   "$mmc = '{\"components\":[{\"cachedName\":\"LWJGL 3\",\"cachedVersion\":\"3.3.1\",\"cachedVolatile\":true,\"dependencyOnly\":true,\"uid\":\"org.lwjgl3\",\"version\":\"3.3.1\"},{\"cachedName\":\"Minecraft\",\"cachedRequires\":[{\"suggests\":\"3.3.1\",\"uid\":\"org.lwjgl3\"}],\"cachedVersion\":\"1.20.1\",\"important\":true,\"uid\":\"net.minecraft\",\"version\":\"1.20.1\"},{\"cachedName\":\"Forge\",\"cachedRequires\":[{\"equals\":\"1.20.1\",\"uid\":\"net.minecraft\"}],\"cachedVersion\":\"47.4.32\",\"uid\":\"net.minecraftforge\",\"version\":\"47.4.32\"}],\"formatVersion\":1}';" ^
   "[IO.File]::WriteAllText('%INST_DIR%\mmc-pack.json', $mmc)"
@@ -80,8 +80,8 @@ if errorlevel 1 (
     echo [NOTE] PACK_URL still has placeholder text; Prism will sync mods once you set PACK_URL.
 )
 
-:: [4/4] Pre-add Localhost & Internet servers to servers.dat (uncompressed NBT)
-echo [4/4] Pre-adding Localhost and Internet servers to servers.dat...
+:: [4/4] Pre-add LAN & Internet servers to servers.dat (uncompressed NBT)
+echo [4/4] Pre-adding Local LAN and Internet servers to servers.dat...
 powershell -NoProfile -Command ^
   "$ms = New-Object System.IO.MemoryStream; $bw = New-Object System.IO.BinaryWriter($ms);" ^
   "function WStr([string]$s){ $b=[Text.Encoding]::UTF8.GetBytes($s); $bw.Write([byte](($b.Length -shr 8) -band 255)); $bw.Write([byte]($b.Length -band 255)); $bw.Write($b) };" ^

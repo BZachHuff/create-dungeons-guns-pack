@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "Setup-CreateDungeonsAndGuns.bat"
-hash = "8e9b0afc1a133b7f3ecb944460289b0ff8f4b17b8ab3d6eeda12d32784f4d6f6"
+hash = "cc1e2258b8bd239961eba274e5456fe98a2d6940522c80767a3a4d8266e5c5d8"
 
 [[files]]
 file = "kubejs/README.txt"
