@@ -1,0 +1,13 @@
+name = "Create: Rubberworks"
+filename = "rubberworks-forge-1.20.1-1.0.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/v2rl0YB8/versions/HKLZhzJl/rubberworks-forge-1.20.1-1.0.3.jar"
+hash-format = "sha512"
+hash = "c7591f57205884ea00d577c392bcfe43c98e461de515fb89c976c2f1347e88e9a17e5046a25d1a61ff7a3db75d655af64a62124a85a668318e68cd87c042e571"
+
+[update]
+[update.modrinth]
+mod-id = "v2rl0YB8"
+version = "HKLZhzJl"

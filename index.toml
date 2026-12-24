@@ -285,10 +285,6 @@ file = "kubejs/server_scripts/cantrips.js"
 hash = "f5f7ef840077f3d884293a8375942ae3454a2472807105fa44e0f9af12c12688"
 
 [[files]]
-file = "kubejs/server_scripts/day_night_length.js"
-hash = "8e46f30ca8e983de8454f19ec2004df3330b1188352f57f319e28e33c0a493f7"
-
-[[files]]
 file = "kubejs/server_scripts/easy_harvest.js"
 hash = "9e3930b827d591a96e278061765f06cf78b4708993718cb327e5553cc1d41089"
 
@@ -348,6 +344,11 @@ hash = "4e81241ba2da06f425efc5e09fb6b38470125c1581c39e1310c5843a0b96ec76"
 metafile = true
 
 [[files]]
+file = "mods/betterdays.pw.toml"
+hash = "598205e268c0f43a288b21fcccacf3eded9662270a0411bb0d025bfcb2ed043d"
+metafile = true
+
+[[files]]
 file = "mods/blockui-1.20.1-1.0.193.jar"
 hash = "0658aea747cfaea37171ea0794e420c4ac40e638b1d7dec50d196086b80a4cb7"
 
@@ -379,6 +380,16 @@ metafile = true
 [[files]]
 file = "mods/create-clockwork.pw.toml"
 hash = "55742f9188bb01ca16ba59c097bf30d6bc235cfe81263f6b1aa4780ecb6343d8"
+metafile = true
+
+[[files]]
+file = "mods/create-mechanical-botany.pw.toml"
+hash = "002c2b23fb25f66afc5a9327dfb137b89a936b2924bb561f674d5378d6335e22"
+metafile = true
+
+[[files]]
+file = "mods/create-rubberworks.pw.toml"
+hash = "54e34acf0d1086a532075c440d73dc0139a6ae9fc8549535013cf57c8aa6f3d4"
 metafile = true
 
 [[files]]
@@ -554,6 +565,11 @@ hash = "736d3d09ea2fb87f8477f72d81a1f17b8ba6ad61a9cee9c122a37b2ccbdd62c9"
 metafile = true
 
 [[files]]
+file = "mods/parcool.pw.toml"
+hash = "0e33d57c1796de19fcaaf05877e16b666f42aecbe6f8838ba3c933da3810987e"
+metafile = true
+
+[[files]]
 file = "mods/playeranimator.pw.toml"
 hash = "765987a78e5d8c782d0da2de99998b43b5907d6c41347d3804045ad109e4a586"
 metafile = true
@@ -655,6 +671,11 @@ metafile = true
 [[files]]
 file = "mods/yacl.pw.toml"
 hash = "f3b3d035b89519faccc4ddd8b0b4407ce96c0eb49068fe50a445d43a3baa8bea"
+metafile = true
+
+[[files]]
+file = "mods/yori3os-grappling-hooks.pw.toml"
+hash = "1c08f1c07c038330fa3348bd69825e71654e6a7f8bc7f225f54b2a111f61185a"
 metafile = true
 
 [[files]]

@@ -1,0 +1,13 @@
+name = "Yori3o's Grappling Hooks"
+filename = "yo_hooks-forge-5.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/t1p8V2nl/versions/jZnX7Gux/yo_hooks-forge-5.1.1.jar"
+hash-format = "sha512"
+hash = "89e6c6302d45093469a0d24ec9e2b9a10f5b8b6579f1a58c4fce78e17706f5115c78879bf84a30f07a7e3ea84da8f10585fada0ae39c8bc9b426ccc6c802bd6d"
+
+[update]
+[update.modrinth]
+mod-id = "t1p8V2nl"
+version = "jZnX7Gux"
