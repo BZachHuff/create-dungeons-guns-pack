@@ -293,6 +293,10 @@ file = "kubejs/server_scripts/easy_harvest.js"
 hash = "9e3930b827d591a96e278061765f06cf78b4708993718cb327e5553cc1d41089"
 
 [[files]]
+file = "kubejs/server_scripts/icebreaker_ships.js"
+hash = "7668863b65b2d99fe1b3525edfe026db22348a2d73cc23738e869acd4e51ecdf"
+
+[[files]]
 file = "kubejs/server_scripts/loot_magic_gate.js"
 hash = "3bcb262239618333db1495dfc7d72e6d66f19115c330e998da7760ddb3c6ce59"
 
