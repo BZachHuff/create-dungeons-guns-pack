@@ -301,6 +301,10 @@ file = "kubejs/server_scripts/progression.js"
 hash = "958e81239ca6469478860e9ffd725160ceefa0da473f578b52aa92edd4714cb2"
 
 [[files]]
+file = "kubejs/server_scripts/slab_to_planks.js"
+hash = "aa97908422949ef2566018ca82587db52a95e57bcd29a58f0716b9d88ed77e30"
+
+[[files]]
 file = "kubejs/server_scripts/sleep_counter.js"
 hash = "95a33266a95e0506ca42bbb0c93e65b882f1ceeebb7f22bf85bbc9cfccedcbc7"
 
