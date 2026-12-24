@@ -11,20 +11,25 @@ ServerEvents.recipes(event => {
     // 1. CREATE -> EUREKA! BLOCK-BUILT BOATS (Mid-Game) & NO AIRSHIP CHEESE
     // =========================================================================
     if (Platform.isLoaded('create') && Platform.isLoaded('vs_eureka')) {
-        // Disable Eureka balloons so players build boats/ships instead of flying bases
+        // Disable all Eureka balloons (base + colored) so players use Clockwork for airships
         event.remove({ output: 'vs_eureka:balloon' })
+        event.remove({ output: '#vs_eureka:balloons' })
 
-        // Gate the Oak Ship Helm behind Create Brass & Precision Mechanism
-        event.remove({ output: 'vs_eureka:oak_ship_helm' })
-        event.shaped('vs_eureka:oak_ship_helm', [
-            ' B ',
-            'BPB',
-            'W W'
-        ], {
-            B: 'create:brass_ingot',
-            P: 'create:precision_mechanism',
-            W: '#minecraft:planks'
-        }).id('pack:progression/eureka_oak_ship_helm')
+        // Gate all Eureka Ship Helm wood variants behind Create Brass & Precision Mechanism
+        var helmWoods = ['oak', 'spruce', 'birch', 'jungle', 'acacia', 'dark_oak', 'crimson', 'warped']
+        helmWoods.forEach(wood => {
+            var helmId = `vs_eureka:${wood}_ship_helm`
+            event.remove({ output: helmId })
+            event.shaped(helmId, [
+                ' B ',
+                'BPB',
+                'W W'
+            ], {
+                B: 'create:brass_ingot',
+                P: 'create:precision_mechanism',
+                W: `minecraft:${wood}_planks`
+            }).id(`pack:progression/eureka_${wood}_ship_helm`)
+        })
     }
 
     // =========================================================================

@@ -298,7 +298,7 @@ hash = "3bcb262239618333db1495dfc7d72e6d66f19115c330e998da7760ddb3c6ce59"
 
 [[files]]
 file = "kubejs/server_scripts/progression.js"
-hash = "e5b72954e81d8c7e22aaccbafe37790bd37f204b32dfa9f12f5909d496532db6"
+hash = "958e81239ca6469478860e9ffd725160ceefa0da473f578b52aa92edd4714cb2"
 
 [[files]]
 file = "kubejs/server_scripts/sleep_counter.js"
