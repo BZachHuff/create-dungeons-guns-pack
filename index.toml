@@ -302,7 +302,7 @@ hash = "958e81239ca6469478860e9ffd725160ceefa0da473f578b52aa92edd4714cb2"
 
 [[files]]
 file = "kubejs/server_scripts/slab_to_planks.js"
-hash = "aa97908422949ef2566018ca82587db52a95e57bcd29a58f0716b9d88ed77e30"
+hash = "1213d6a087f028ebb06fbbc4d51e3217f342d4638aa7c798f8ed873dba2cea77"
 
 [[files]]
 file = "kubejs/server_scripts/sleep_counter.js"
