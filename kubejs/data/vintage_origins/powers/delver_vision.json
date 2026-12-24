@@ -1,4 +1,15 @@
 {
-  "type": "origins:night_vision",
-  "strength": 0.65
+  "type": "origins:stacking_status_effect",
+  "min_stacks": 0,
+  "max_stacks": 1,
+  "duration_per_stack": 400,
+  "tick_rate": 20,
+  "effect": {
+    "effect": "minecraft:night_vision",
+    "duration": 400,
+    "amplifier": 0,
+    "is_ambient": true,
+    "show_particles": false,
+    "show_icon": false
+  }
 }
