@@ -35,7 +35,10 @@ ServerEvents.tick(event => {
     })
 
     if (newlySleeping) {
-        var msg = Text.gold(`[Sleep] ${newlySleeping} is sleeping (${currentSleepingCount}/${overworldPlayers.length})`)
+        var pct = parseInt(event.server.gameRules.get('playersSleepingPercentage'), 10)
+        if (isNaN(pct)) pct = 50
+        var needed = Math.max(1, Math.ceil(overworldPlayers.length * pct / 100))
+        var msg = Text.gold(`[Sleep] ${newlySleeping} is sleeping (${currentSleepingCount}/${needed} needed)`)
         overworldPlayers.forEach(p => p.tell(msg))
     }
 })

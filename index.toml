@@ -306,7 +306,7 @@ hash = "958e81239ca6469478860e9ffd725160ceefa0da473f578b52aa92edd4714cb2"
 
 [[files]]
 file = "kubejs/server_scripts/sleep_counter.js"
-hash = "5ac700c2fd3bd60660e913e59f12604930be3df255410167b589a0e9aa052855"
+hash = "95a33266a95e0506ca42bbb0c93e65b882f1ceeebb7f22bf85bbc9cfccedcbc7"
 
 [[files]]
 file = "kubejs/server_scripts/smart_double_chest.js"
