@@ -584,6 +584,16 @@ hash = "f49c7302f7a044aae67740fac3a7558ca2f26b3a89a69a3940d516a40e3b75b7"
 metafile = true
 
 [[files]]
+file = "mods/sodium-dynamic-lights.pw.toml"
+hash = "8ef5b5b44196ec9e67d3efa24ed91ddcea184c42532e715b1288e8330671f192"
+metafile = true
+
+[[files]]
+file = "mods/sodium-options-api.pw.toml"
+hash = "2e2b2b726127d5589b3fe302fdc5a3bece66af032a4ed9c256e0ef7c115d9cbc"
+metafile = true
+
+[[files]]
 file = "mods/some-assembly-required.pw.toml"
 hash = "e64d9a8c1c658aa4cf6279bc164ea8b68f14305e13320a85694075d83d9a1279"
 metafile = true
@@ -620,6 +630,11 @@ metafile = true
 [[files]]
 file = "mods/treechop.pw.toml"
 hash = "f156304cd261a234aee02630dc33e8ad6b3a10898d5b0a7069d1a88f9b607813"
+metafile = true
+
+[[files]]
+file = "mods/txnilib.pw.toml"
+hash = "309af245cd7dedf7ced3ed9ea99cd005eb7638cec4bca78ad9867f61e2239c55"
 metafile = true
 
 [[files]]
