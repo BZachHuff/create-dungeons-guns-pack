@@ -333,6 +333,10 @@ file = "kubejs/startup_scripts/no_farmland_trample.js"
 hash = "ed5201c1b87d14f19f9652510b58a87a3e27f6cad50b9d1a96e67503dd441084"
 
 [[files]]
+file = "mods/animal_feeding_trough-1.1.0+1.20.1-forge.jar"
+hash = "367fbc5cf0931b39793b89c7cfbbf4d78e41d227dfbdd6f0be6ed17e2ad7b538"
+
+[[files]]
 file = "mods/antique-atlas-4.pw.toml"
 hash = "462711ce0b01972d8c08e2501860015ecc1b0c4df9ffad951de43b4dab393462"
 metafile = true
