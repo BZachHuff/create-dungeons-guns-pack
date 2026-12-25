@@ -688,11 +688,6 @@ hash = "8669708ff6478c72e7c5aa8c25c66e8178bbb316a684b86505fc986631eae6a3"
 metafile = true
 
 [[files]]
-file = "mods/weather2-compatibility-bridge.pw.toml"
-hash = "0afb11f4f0b9738b6192bf448141c85be5ef80157d02bf323caa53d2745c1f21"
-metafile = true
-
-[[files]]
 file = "mods/when-dungeons-arise.pw.toml"
 hash = "1901cefc095dfaeafb78fc34610febb36f9e4a0ae32f7b96f484f0dacc94c681"
 metafile = true
