@@ -39,6 +39,7 @@ var hudWeatherStr = 'Clear'
 var hudWeatherComp = Text.of(hudWeatherStr)
 var hudWeatherColor = (0xFFE8EEF5 | 0)
 var hudTickCounter = 0
+var lastCompassDeg = 0
 
 function approxTextWidth(font, str) {
     if (font) {
@@ -62,12 +63,71 @@ function getVecCoord(v, axis) {
     if (!v) return 0
     try {
         if (axis === 'x') return typeof v.x === 'function' ? Number(v.x()) : Number(v.x)
+        if (axis === 'y') return typeof v.y === 'function' ? Number(v.y()) : Number(v.y)
         if (axis === 'z') return typeof v.z === 'function' ? Number(v.z()) : Number(v.z)
     } catch (e) {}
     return 0
 }
 
-function detectWeatherCondition(player) {
+function getWorldPosition(mc, player) {
+    var px = Number(player.x)
+    var py = Number(player.y)
+    var pz = Number(player.z)
+    // When mounted on a Valkyrien Skies ship, entity coordinates can be in shipyard space
+    if (Math.abs(px) > 500000 || Math.abs(pz) > 500000) {
+        try {
+            var inst = mc || (typeof Client !== 'undefined' ? Client : null)
+            var cam = inst && inst.gameRenderer ? inst.gameRenderer.mainCamera : null
+            if (cam != null) {
+                var pos = cam.getPosition ? cam.getPosition() : cam.position
+                if (pos != null) {
+                    var cx = getVecCoord(pos, 'x')
+                    var cy = getVecCoord(pos, 'y')
+                    var cz = getVecCoord(pos, 'z')
+                    if (isFinite(cx) && isFinite(cy) && isFinite(cz)) {
+                        return { x: cx, y: cy, z: cz }
+                    }
+                }
+            }
+        } catch (e) {}
+    }
+    return { x: px, y: py, z: pz }
+}
+
+function getWorldHeadingDeg(event) {
+    // Camera.getLookVector() includes Valkyrien Skies ship-to-world rotation when at a ship helm,
+    // whereas player.getViewYRot() stays frozen in ship-local space.
+    try {
+        var mc = event.mc
+        var cam = mc && mc.gameRenderer ? mc.gameRenderer.mainCamera : null
+        if (cam != null) {
+            var look = cam.getLookVector ? cam.getLookVector() : cam.lookVector
+            if (look != null) {
+                var lx = getVecCoord(look, 'x')
+                var lz = getVecCoord(look, 'z')
+                if (isFinite(lx) && isFinite(lz)) {
+                    var horizSq = lx * lx + lz * lz
+                    if (horizSq > 0.0004) {
+                        var camDeg = Math.atan2(-lx, lz) * (180.0 / Math.PI)
+                        try {
+                            if (mc.options && mc.options.cameraType && mc.options.cameraType.isMirrored()) {
+                                camDeg += 180.0
+                            }
+                        } catch (e2) {}
+                        lastCompassDeg = ((camDeg % 360) + 360) % 360
+                    }
+                    return lastCompassDeg
+                }
+            }
+        }
+    } catch (e) {}
+
+    var rawYaw = event.player.getViewYRot ? event.player.getViewYRot(event.delta) : event.player.yaw
+    lastCompassDeg = ((rawYaw % 360) + 360) % 360
+    return lastCompassDeg
+}
+
+function detectWeatherCondition(player, worldPos) {
     var level = player.level
     var dim = String(level.dimension)
     if (dim === 'minecraft:the_nether') return { label: 'Nether', color: 0xFFFF8866 | 0 }
@@ -76,8 +136,8 @@ function detectWeatherCondition(player) {
         return { label: 'Dungeon', color: 0xFFC5B4E3 | 0 }
     }
 
-    var px = Number(player.x)
-    var pz = Number(player.z)
+    var px = worldPos ? worldPos.x : Number(player.x)
+    var pz = worldPos ? worldPos.z : Number(player.z)
 
     // 1. Check Weather2 localized storm & wind state
     if (W2ClientTickHandler != null) {
@@ -189,8 +249,10 @@ ClientEvents.tick(event => {
     hudTickCounter++
 
     // Update coordinates every 2 ticks (~10 Hz)
+    var worldPos = null
     if (hudTickCounter % 2 === 0) {
-        var nextCoord = Math.floor(player.x) + ', ' + Math.floor(player.y) + ', ' + Math.floor(player.z)
+        worldPos = getWorldPosition(event.mc || null, player)
+        var nextCoord = Math.floor(worldPos.x) + ', ' + Math.floor(worldPos.y) + ', ' + Math.floor(worldPos.z)
         if (nextCoord !== hudCoordStr) {
             hudCoordStr = nextCoord
             hudCoordComp = Text.of(nextCoord)
@@ -199,7 +261,8 @@ ClientEvents.tick(event => {
 
     // Update active weather every 10 ticks (~2 Hz)
     if (hudTickCounter % 10 === 0) {
-        var res = detectWeatherCondition(player)
+        if (!worldPos) worldPos = getWorldPosition(event.mc || null, player)
+        var res = detectWeatherCondition(player, worldPos)
         if (res.label !== hudWeatherStr || res.color !== hudWeatherColor) {
             hudWeatherStr = res.label
             hudWeatherComp = Text.of(res.label)
@@ -233,8 +296,7 @@ ClientEvents.paintScreen(event => {
     var weatherBoxW = weatherTextW + SIDE_PAD_X * 2
     var weatherBoxX = left + barW + SIDE_GAP
 
-    var rawYaw = event.player.getViewYRot ? event.player.getViewYRot(event.delta) : event.player.yaw
-    var playerDeg = ((rawYaw % 360) + 360) % 360
+    var playerDeg = getWorldHeadingDeg(event)
 
     // Batch compass bar + side pills + tick marks + center pip in one draw call
     event.setPositionColorShader()
