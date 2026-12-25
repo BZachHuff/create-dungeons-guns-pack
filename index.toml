@@ -290,7 +290,7 @@ hash = "9e3930b827d591a96e278061765f06cf78b4708993718cb327e5553cc1d41089"
 
 [[files]]
 file = "kubejs/server_scripts/icebreaker_ships.js"
-hash = "7668863b65b2d99fe1b3525edfe026db22348a2d73cc23738e869acd4e51ecdf"
+hash = "31b110e6268da1175c257645f39ad29c9bc6a01235c365da2da0e018a47d931f"
 
 [[files]]
 file = "kubejs/server_scripts/loot_magic_gate.js"
