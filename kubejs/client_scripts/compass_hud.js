@@ -1,4 +1,4 @@
-// KubeJS 6 (1.20.1 Forge) - Small Scrolling Top-Center Compass HUD
+// KubeJS 6 (1.20.1 Forge) - Top-Center Scrolling Compass + Coordinates + Active Weather HUD
 // Pure client-side HUD rendered via KubeJS PaintScreenEventJS (60+ FPS smooth interpolation).
 
 var COMPASS_HALF_W = 76
@@ -6,6 +6,8 @@ var COMPASS_Y = 4
 var COMPASS_H = 13
 var COMPASS_FADE_EDGE = 16
 var COMPASS_Z = 0
+var SIDE_GAP = 4
+var SIDE_PAD_X = 5
 
 var COMPASS_DIRS = [
     { deg: 0,   text: Text.of('S'),  hw: 3, rgb: 0xFFFFFF },
@@ -18,6 +20,202 @@ var COMPASS_DIRS = [
     { deg: 315, text: Text.of('SE'), hw: 6, rgb: 0xB8C2D0 }
 ]
 
+// Optional Weather2 client bindings (safe if Weather2 isn't loaded)
+var W2ClientTickHandler = null
+var W2StormObject = null
+var W2ParticleStorm = null
+try {
+    W2ClientTickHandler = Java.loadClass('weather2.ClientTickHandler')
+    W2StormObject = Java.loadClass('weather2.weathersystem.storm.StormObject')
+    W2ParticleStorm = Java.loadClass('weather2.weathersystem.storm.WeatherObjectParticleStorm')
+} catch (e) {
+    W2ClientTickHandler = null
+}
+
+// Cached HUD pill state (updated in ClientEvents.tick to keep paintScreen allocation-free)
+var hudCoordStr = '0, 0, 0'
+var hudCoordComp = Text.of(hudCoordStr)
+var hudWeatherStr = 'Clear'
+var hudWeatherComp = Text.of(hudWeatherStr)
+var hudWeatherColor = (0xFFE8EEF5 | 0)
+var hudTickCounter = 0
+
+function approxTextWidth(font, str) {
+    if (font) {
+        try {
+            return Number(font.width(str))
+        } catch (e) {}
+    }
+    var w = 0
+    var i, ch
+    for (i = 0; i < str.length; i++) {
+        ch = str.charAt(i)
+        if (ch === 'i' || ch === 'l' || ch === '!' || ch === '.' || ch === ',' || ch === ':') w += 2
+        else if (ch === 'I' || ch === 't' || ch === ' ') w += 4
+        else if (ch === 'f' || ch === 'k') w += 5
+        else w += 6
+    }
+    return w
+}
+
+function getVecCoord(v, axis) {
+    if (!v) return 0
+    try {
+        if (axis === 'x') return typeof v.x === 'function' ? Number(v.x()) : Number(v.x)
+        if (axis === 'z') return typeof v.z === 'function' ? Number(v.z()) : Number(v.z)
+    } catch (e) {}
+    return 0
+}
+
+function detectWeatherCondition(player) {
+    var level = player.level
+    var dim = String(level.dimension)
+    if (dim === 'minecraft:the_nether') return { label: 'Nether', color: 0xFFFF8866 | 0 }
+    if (dim === 'minecraft:the_end') return { label: 'The End', color: 0xFFD0A8FF | 0 }
+    if (dim.indexOf('dungeon') >= 0 || dim.indexOf('pocket') >= 0) {
+        return { label: 'Dungeon', color: 0xFFC5B4E3 | 0 }
+    }
+
+    var px = Number(player.x)
+    var pz = Number(player.z)
+
+    // 1. Check Weather2 localized storm & wind state
+    if (W2ClientTickHandler != null) {
+        try {
+            var wm = W2ClientTickHandler.weatherManager
+            if (wm != null) {
+                var storms = wm.getStormObjects()
+                var bestRank = 0
+                var bestLabel = null
+                var bestColor = 0xFFE8EEF5 | 0
+                var stormNearby = false
+
+                if (storms != null) {
+                    var count = storms.size()
+                    var i, obj, pos, ox, oz, dx, dz, dist, radius, stype, stage, precip, rank, lbl, col
+                    for (i = 0; i < count; i++) {
+                        obj = storms.get(i)
+                        if (!obj) continue
+                        pos = obj.pos
+                        if (!pos) continue
+                        ox = getVecCoord(pos, 'x')
+                        oz = getVecCoord(pos, 'z')
+                        dx = ox - px
+                        dz = oz - pz
+                        dist = Math.sqrt(dx * dx + dz * dz)
+                        radius = Number(obj.getSize())
+                        if (radius < 30) radius = 30
+
+                        if (W2ParticleStorm != null && (obj instanceof W2ParticleStorm)) {
+                            if (dist <= radius * 1.15) {
+                                stype = String(obj.getType())
+                                if (stype === 'SANDSTORM') {
+                                    rank = 85; lbl = 'Sandstorm'; col = 0xFFE8B86D | 0
+                                } else {
+                                    rank = 85; lbl = 'Blizzard'; col = 0xFF9BE7FF | 0
+                                }
+                                if (rank > bestRank) { bestRank = rank; bestLabel = lbl; bestColor = col }
+                            } else if (dist <= radius + 140) {
+                                stormNearby = true
+                            }
+                            continue
+                        }
+
+                        if (W2StormObject != null && (obj instanceof W2StormObject)) {
+                            stage = Number(obj.levelCurIntensityStage)
+                            precip = Boolean(obj.attrib_precipitation)
+                            if (dist <= radius) {
+                                rank = 0; lbl = null; col = 0xFFE8EEF5 | 0
+                                if (stage >= Number(W2StormObject.STATE_STAGE1)) {
+                                    rank = 100; lbl = 'Tornado'; col = 0xFFFF5555 | 0
+                                } else if (stage >= Number(W2StormObject.STATE_FORMING)) {
+                                    rank = 90; lbl = 'Funnel Cloud'; col = 0xFFFF7A59 | 0
+                                } else if (stage >= Number(W2StormObject.STATE_HAIL)) {
+                                    rank = 80; lbl = 'Hailstorm'; col = 0xFF88D4FF | 0
+                                } else if (stage >= Number(W2StormObject.STATE_HIGHWIND)) {
+                                    rank = 70; lbl = 'Severe Storm'; col = 0xFFFFA94D | 0
+                                } else if (stage >= Number(W2StormObject.STATE_THUNDER)) {
+                                    rank = 60; lbl = 'Thunderstorm'; col = 0xFFFFD166 | 0
+                                } else if (precip) {
+                                    if (obj.canSnowFromCloudTemperature) {
+                                        rank = 50; lbl = 'Snowing'; col = 0xFFC8F0FF | 0
+                                    } else {
+                                        rank = 50; lbl = 'Raining'; col = 0xFF74B9FF | 0
+                                    }
+                                } else if (dist <= radius * 0.85) {
+                                    rank = 20; lbl = 'Cloudy'; col = 0xFFB8C2D0 | 0
+                                }
+                                if (rank > bestRank) { bestRank = rank; bestLabel = lbl; bestColor = col }
+                            } else if (dist <= radius + 140 && (precip || stage >= Number(W2StormObject.STATE_THUNDER))) {
+                                stormNearby = true
+                            }
+                        }
+                    }
+                }
+
+                if (bestLabel != null) {
+                    return { label: bestLabel, color: bestColor }
+                }
+
+                // Check high ambient wind when not inside a storm cell
+                var windMgr = wm.getWindManager()
+                if (windMgr != null) {
+                    var wSpeed = Number(windMgr.getWindSpeed())
+                    if (wSpeed >= 0.8) {
+                        return { label: 'Windy', color: 0xFFA8DADC | 0 }
+                    }
+                }
+
+                if (stormNearby) {
+                    return { label: 'Storm Nearby', color: 0xFFD4B483 | 0 }
+                }
+            }
+        } catch (e) {}
+    }
+
+    // 2. Fallback to vanilla global weather state
+    try {
+        if (level.thundering) return { label: 'Thunderstorm', color: 0xFFFFD166 | 0 }
+        if (level.raining) return { label: 'Raining', color: 0xFF74B9FF | 0 }
+    } catch (e) {}
+
+    return { label: 'Clear', color: 0xFFE8EEF5 | 0 }
+}
+
+ClientEvents.tick(event => {
+    var player = event.player
+    if (!player) return
+
+    hudTickCounter++
+
+    // Update coordinates every 2 ticks (~10 Hz)
+    if (hudTickCounter % 2 === 0) {
+        var nextCoord = Math.floor(player.x) + ', ' + Math.floor(player.y) + ', ' + Math.floor(player.z)
+        if (nextCoord !== hudCoordStr) {
+            hudCoordStr = nextCoord
+            hudCoordComp = Text.of(nextCoord)
+        }
+    }
+
+    // Update active weather every 10 ticks (~2 Hz)
+    if (hudTickCounter % 10 === 0) {
+        var res = detectWeatherCondition(player)
+        if (res.label !== hudWeatherStr || res.color !== hudWeatherColor) {
+            hudWeatherStr = res.label
+            hudWeatherComp = Text.of(res.label)
+            hudWeatherColor = res.color
+        }
+    }
+})
+
+function drawHudBox(event, x, y, w, h) {
+    event.rectangle(x, y, COMPASS_Z, w, h, 0x7A101216 | 0)
+    event.rectangle(x, y, COMPASS_Z, w, 1, 0x55384050 | 0)
+    event.rectangle(x, y + h - 1, COMPASS_Z, w, 1, 0xAA525C70 | 0)
+    event.rectangle(x, y, COMPASS_Z, 1, h, 0x66485060 | 0)
+    event.rectangle(x + w - 1, y, COMPASS_Z, 1, h, 0x66485060 | 0)
+}
+
 ClientEvents.paintScreen(event => {
     if (event.inventory || event.screen != null) return
     if (!event.player) return
@@ -27,20 +225,26 @@ ClientEvents.paintScreen(event => {
     var left = cx - COMPASS_HALF_W
     var barW = COMPASS_HALF_W * 2
 
+    var coordTextW = approxTextWidth(event.font, hudCoordStr)
+    var coordBoxW = coordTextW + SIDE_PAD_X * 2
+    var coordBoxX = left - SIDE_GAP - coordBoxW
+
+    var weatherTextW = approxTextWidth(event.font, hudWeatherStr)
+    var weatherBoxW = weatherTextW + SIDE_PAD_X * 2
+    var weatherBoxX = left + barW + SIDE_GAP
+
     var rawYaw = event.player.getViewYRot ? event.player.getViewYRot(event.delta) : event.player.yaw
     var playerDeg = ((rawYaw % 360) + 360) % 360
 
-    // Batch all bar chrome + tick marks + center pip in one draw call
+    // Batch compass bar + side pills + tick marks + center pip in one draw call
     event.setPositionColorShader()
     event.blend(true)
     event.beginQuads(false)
 
-    // Translucent dark ribbon + subtle borders
-    event.rectangle(left, COMPASS_Y, COMPASS_Z, barW, COMPASS_H, 0x7A101216 | 0)
-    event.rectangle(left, COMPASS_Y, COMPASS_Z, barW, 1, 0x55384050 | 0)
-    event.rectangle(left, COMPASS_Y + COMPASS_H - 1, COMPASS_Z, barW, 1, 0xAA525C70 | 0)
-    event.rectangle(left, COMPASS_Y, COMPASS_Z, 1, COMPASS_H, 0x66485060 | 0)
-    event.rectangle(left + barW - 1, COMPASS_Y, COMPASS_Z, 1, COMPASS_H, 0x66485060 | 0)
+    // Left pill (Coordinates), Center (Compass), Right pill (Weather)
+    drawHudBox(event, coordBoxX, COMPASS_Y, coordBoxW, COMPASS_H)
+    drawHudBox(event, left, COMPASS_Y, barW, COMPASS_H)
+    drawHudBox(event, weatherBoxX, COMPASS_Y, weatherBoxW, COMPASS_H)
 
     // 15-degree tick marks (skip multiples of 45 where labels sit)
     var deg, diff, dist, alpha, tx, tickColor
@@ -68,7 +272,11 @@ ClientEvents.paintScreen(event => {
 
     event.end()
 
-    // Cardinal & intercardinal labels
+    // Draw Coordinates (left) & Active Weather (right)
+    event.text(hudCoordComp, coordBoxX + SIDE_PAD_X, COMPASS_Y + 3, 0xFFE8EEF5 | 0, true)
+    event.text(hudWeatherComp, weatherBoxX + SIDE_PAD_X, COMPASS_Y + 3, hudWeatherColor, true)
+
+    // Cardinal & intercardinal compass labels
     var i, entry, labelX, labelColor
     for (i = 0; i < COMPASS_DIRS.length; i++) {
         entry = COMPASS_DIRS[i]
@@ -80,7 +288,6 @@ ClientEvents.paintScreen(event => {
         if (dist > COMPASS_HALF_W - COMPASS_FADE_EDGE) {
             alpha = Math.floor(255 * (COMPASS_HALF_W - dist) / COMPASS_FADE_EDGE)
         }
-        // Minecraft Font treats alpha < 4 as opaque; skip very faint labels
         if (alpha < 24) continue
 
         labelX = Math.round(cx + diff - entry.hw)
