@@ -40,6 +40,7 @@ var hudWeatherComp = Text.of(hudWeatherStr)
 var hudWeatherColor = (0xFFE8EEF5 | 0)
 var hudTickCounter = 0
 var lastCompassDeg = 0
+var hudDebugLogged = false
 
 function approxTextWidth(font, str) {
     if (font) {
@@ -59,14 +60,56 @@ function approxTextWidth(font, str) {
     return w
 }
 
+function isValidNum(n) {
+    return typeof n === 'number' && !isNaN(n) && isFinite(n)
+}
+
 function getVecCoord(v, axis) {
-    if (!v) return 0
+    if (!v) return NaN
     try {
-        if (axis === 'x') return typeof v.x === 'function' ? Number(v.x()) : Number(v.x)
-        if (axis === 'y') return typeof v.y === 'function' ? Number(v.y()) : Number(v.y)
-        if (axis === 'z') return typeof v.z === 'function' ? Number(v.z()) : Number(v.z)
+        // JOML Vector3f/Vector3fc has pure method get(int) with no field-name collision
+        if (typeof v.get === 'function') {
+            var idx = axis === 'x' ? 0 : (axis === 'y' ? 1 : 2)
+            var g = Number(v.get(idx))
+            if (isValidNum(g)) return g
+        }
     } catch (e) {}
-    return 0
+    try {
+        var val
+        if (axis === 'x') val = typeof v.x === 'function' ? v.x() : v.x
+        else if (axis === 'y') val = typeof v.y === 'function' ? v.y() : v.y
+        else val = typeof v.z === 'function' ? v.z() : v.z
+        var num = Number(val)
+        if (isValidNum(num)) return num
+    } catch (e) {}
+    return NaN
+}
+
+function getMainCameraSafe(mc) {
+    if (!mc) return null
+    var gr = null
+    try { gr = mc.gameRenderer } catch (e) {}
+    if (!gr) return null
+    try { if (typeof gr.getMainCamera === 'function') return gr.getMainCamera() } catch (e) {}
+    try { if (gr.mainCamera) return gr.mainCamera } catch (e) {}
+    try { if (typeof gr.m_109153_ === 'function') return gr.m_109153_() } catch (e) {}
+    return null
+}
+
+function getCameraLookSafe(cam) {
+    if (!cam) return null
+    try { if (typeof cam.getLookVector === 'function') return cam.getLookVector() } catch (e) {}
+    try { if (cam.lookVector) return cam.lookVector } catch (e) {}
+    try { if (typeof cam.m_253058_ === 'function') return cam.m_253058_() } catch (e) {}
+    return null
+}
+
+function getCameraPosSafe(cam) {
+    if (!cam) return null
+    try { if (typeof cam.getPosition === 'function') return cam.getPosition() } catch (e) {}
+    try { if (cam.position) return cam.position } catch (e) {}
+    try { if (typeof cam.m_90583_ === 'function') return cam.m_90583_() } catch (e) {}
+    return null
 }
 
 function getWorldPosition(mc, player) {
@@ -74,57 +117,78 @@ function getWorldPosition(mc, player) {
     var py = Number(player.y)
     var pz = Number(player.z)
     // When mounted on a Valkyrien Skies ship, entity coordinates can be in shipyard space
-    if (Math.abs(px) > 500000 || Math.abs(pz) > 500000) {
+    if (!isValidNum(px) || !isValidNum(pz) || Math.abs(px) > 500000 || Math.abs(pz) > 500000) {
         try {
             var inst = mc || (typeof Client !== 'undefined' ? Client : null)
-            var cam = inst && inst.gameRenderer ? inst.gameRenderer.mainCamera : null
-            if (cam != null) {
-                var pos = cam.getPosition ? cam.getPosition() : cam.position
-                if (pos != null) {
-                    var cx = getVecCoord(pos, 'x')
-                    var cy = getVecCoord(pos, 'y')
-                    var cz = getVecCoord(pos, 'z')
-                    if (isFinite(cx) && isFinite(cy) && isFinite(cz)) {
-                        return { x: cx, y: cy, z: cz }
-                    }
+            var cam = getMainCameraSafe(inst)
+            var pos = getCameraPosSafe(cam)
+            if (pos != null) {
+                var cx = getVecCoord(pos, 'x')
+                var cy = getVecCoord(pos, 'y')
+                var cz = getVecCoord(pos, 'z')
+                if (isValidNum(cx) && isValidNum(cy) && isValidNum(cz)) {
+                    return { x: cx, y: cy, z: cz }
                 }
             }
         } catch (e) {}
     }
-    return { x: px, y: py, z: pz }
+    return {
+        x: isValidNum(px) ? px : 0,
+        y: isValidNum(py) ? py : 0,
+        z: isValidNum(pz) ? pz : 0
+    }
 }
 
 function getWorldHeadingDeg(event) {
     // Camera.getLookVector() includes Valkyrien Skies ship-to-world rotation when at a ship helm,
     // whereas player.getViewYRot() stays frozen in ship-local space.
-    try {
-        var mc = event.mc
-        var cam = mc && mc.gameRenderer ? mc.gameRenderer.mainCamera : null
-        if (cam != null) {
-            var look = cam.getLookVector ? cam.getLookVector() : cam.lookVector
-            if (look != null) {
-                var lx = getVecCoord(look, 'x')
-                var lz = getVecCoord(look, 'z')
-                if (isFinite(lx) && isFinite(lz)) {
-                    var horizSq = lx * lx + lz * lz
-                    if (horizSq > 0.0004) {
-                        var camDeg = Math.atan2(-lx, lz) * (180.0 / Math.PI)
-                        try {
-                            if (mc.options && mc.options.cameraType && mc.options.cameraType.isMirrored()) {
-                                camDeg += 180.0
-                            }
-                        } catch (e2) {}
-                        lastCompassDeg = ((camDeg % 360) + 360) % 360
+    var mc = event.mc || (typeof Client !== 'undefined' ? Client : null)
+    var cam = getMainCameraSafe(mc)
+    var look = getCameraLookSafe(cam)
+    if (look != null) {
+        var lx = getVecCoord(look, 'x')
+        var lz = getVecCoord(look, 'z')
+        if (isValidNum(lx) && isValidNum(lz)) {
+            var horizSq = lx * lx + lz * lz
+            if (horizSq > 0.0004) {
+                var camDeg = Math.atan2(-lx, lz) * (180.0 / Math.PI)
+                try {
+                    if (mc && mc.options && mc.options.cameraType && mc.options.cameraType.isMirrored()) {
+                        camDeg += 180.0
                     }
-                    return lastCompassDeg
+                } catch (e2) {}
+                if (isValidNum(camDeg)) {
+                    lastCompassDeg = ((camDeg % 360) + 360) % 360
                 }
             }
+            if (!hudDebugLogged) {
+                hudDebugLogged = true
+                console.info('[CompassHUD] using mainCamera lookVector: lx=' + lx + ' lz=' + lz + ' deg=' + lastCompassDeg)
+            }
+            return isValidNum(lastCompassDeg) ? lastCompassDeg : 0
+        }
+    }
+
+    var rawYaw = NaN
+    try {
+        if (event.player && typeof event.player.getViewYRot === 'function') {
+            rawYaw = Number(event.player.getViewYRot(event.delta))
         }
     } catch (e) {}
-
-    var rawYaw = event.player.getViewYRot ? event.player.getViewYRot(event.delta) : event.player.yaw
-    lastCompassDeg = ((rawYaw % 360) + 360) % 360
-    return lastCompassDeg
+    if (!isValidNum(rawYaw)) {
+        try { rawYaw = Number(event.player.yaw) } catch (e) {}
+    }
+    if (!isValidNum(rawYaw)) {
+        try { rawYaw = Number(event.player.yRot) } catch (e) {}
+    }
+    if (isValidNum(rawYaw)) {
+        lastCompassDeg = ((rawYaw % 360) + 360) % 360
+    }
+    if (!hudDebugLogged) {
+        hudDebugLogged = true
+        console.info('[CompassHUD] fallback yaw: cam=' + (cam != null) + ' look=' + (look != null) + ' rawYaw=' + rawYaw + ' deg=' + lastCompassDeg)
+    }
+    return isValidNum(lastCompassDeg) ? lastCompassDeg : 0
 }
 
 function detectWeatherCondition(player, worldPos) {
@@ -160,6 +224,7 @@ function detectWeatherCondition(player, worldPos) {
                         if (!pos) continue
                         ox = getVecCoord(pos, 'x')
                         oz = getVecCoord(pos, 'z')
+                        if (!isValidNum(ox) || !isValidNum(oz)) continue
                         dx = ox - px
                         dz = oz - pz
                         dist = Math.sqrt(dx * dx + dz * dz)
@@ -297,6 +362,7 @@ ClientEvents.paintScreen(event => {
     var weatherBoxX = left + barW + SIDE_GAP
 
     var playerDeg = getWorldHeadingDeg(event)
+    if (!isValidNum(playerDeg)) playerDeg = 0
 
     // Batch compass bar + side pills + tick marks + center pip in one draw call
     event.setPositionColorShader()
