@@ -14,7 +14,7 @@ hash = "40b61bf4fb99077b2a714954e9e605a79bf89af99dc199965e36eaf3e1bf7359"
 
 [[files]]
 file = "kubejs/client_scripts/compass_hud.js"
-hash = "b0c878a7a0e5ddfbf48f19815427ed109f067d358e0424fe640c714eb3d10c5f"
+hash = "f878d24f6aac302aec5eabf06a45dd7c3eceedf6ed3a563f64241600f81bab9e"
 
 [[files]]
 file = "kubejs/config/common.json"

@@ -8,6 +8,7 @@ var COMPASS_FADE_EDGE = 16
 var COMPASS_Z = 0
 var SIDE_GAP = 4
 var SIDE_PAD_X = 5
+var RAD_TO_DEG = 57.29577951308232
 
 var COMPASS_DIRS = [
     { deg: 0,   text: Text.of('S'),  hw: 3, rgb: 0xFFFFFF },
@@ -151,7 +152,10 @@ function getWorldHeadingDeg(event) {
         if (isValidNum(lx) && isValidNum(lz)) {
             var horizSq = lx * lx + lz * lz
             if (horizSq > 0.0004) {
-                var camDeg = Math.atan2(-lx, lz) * (180.0 / Math.PI)
+                var rad = (typeof JavaMath !== 'undefined' && JavaMath.atan2)
+                    ? Number(JavaMath.atan2(-lx, lz))
+                    : Number(Math.atan2(-lx, lz))
+                var camDeg = rad * RAD_TO_DEG
                 try {
                     if (mc && mc.options && mc.options.cameraType && mc.options.cameraType.isMirrored()) {
                         camDeg += 180.0
