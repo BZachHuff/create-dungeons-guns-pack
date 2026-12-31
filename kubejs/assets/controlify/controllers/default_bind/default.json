@@ -1,0 +1,76 @@
+{
+  "defaults": {
+    "controlify:radial_menu": {
+      "type": "button",
+      "button": "controlify:button/dpad_right"
+    },
+    "controlify:swap_hands": {
+      "type": "empty"
+    },
+    "controlify:pick_block": {
+      "type": "empty"
+    },
+    "controlify:open_chat": {
+      "type": "empty"
+    },
+    "controlify:change_perspective": {
+      "type": "empty"
+    },
+    "fabric-key-binding-api-v1:key.irons_spellbooks.spellbook_cast": {
+      "type": "button",
+      "button": "controlify:button/east"
+    },
+    "fabric-key-binding-api-v1:key.irons_spellbooks.spell_wheel": {
+      "type": "button",
+      "button": "controlify:button/dpad_left"
+    },
+    "fabric-key-binding-api-v1:key.sophisticatedbackpacks.open_backpack": {
+      "type": "button",
+      "button": "controlify:button/dpad_up"
+    },
+    "fabric-key-binding-api-v1:key.antique_atlas.open": {
+      "type": "button",
+      "button": "controlify:button/back"
+    },
+    "fabric-key-binding-api-v1:key.tacz.shoot.desc": {
+      "type": "axis",
+      "axis": "controlify:axis/right_trigger"
+    },
+    "fabric-key-binding-api-v1:key.tacz.aim.desc": {
+      "type": "axis",
+      "axis": "controlify:axis/left_trigger"
+    },
+    "fabric-key-binding-api-v1:key.tacz.reload.desc": {
+      "type": "button",
+      "button": "controlify:button/west"
+    },
+    "fabric-key-binding-api-v1:key.parcool.dodge": {
+      "type": "button",
+      "button": "controlify:button/west"
+    },
+    "fabric-key-binding-api-v1:key.parcool.breakfall": {
+      "type": "button",
+      "button": "controlify:button/west"
+    },
+    "fabric-key-binding-api-v1:key.parcool.horizontal_wall_run": {
+      "type": "button",
+      "button": "controlify:button/west"
+    },
+    "fabric-key-binding-api-v1:key.parcool.fast_move": {
+      "type": "button",
+      "button": "controlify:button/left_stick"
+    },
+    "fabric-key-binding-api-v1:key.parcool.hang": {
+      "type": "axis",
+      "axis": "controlify:axis/left_trigger"
+    },
+    "fabric-key-binding-api-v1:key.parcool.slide_down": {
+      "type": "axis",
+      "axis": "controlify:axis/left_trigger"
+    },
+    "fabric-key-binding-api-v1:key.carry.desc": {
+      "type": "button",
+      "button": "controlify:button/right_stick"
+    }
+  }
+}
