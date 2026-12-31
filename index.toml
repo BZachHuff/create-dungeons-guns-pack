@@ -22,7 +22,7 @@ hash = "40b61bf4fb99077b2a714954e9e605a79bf89af99dc199965e36eaf3e1bf7359"
 
 [[files]]
 file = "kubejs/client_scripts/compass_hud.js"
-hash = "f878d24f6aac302aec5eabf06a45dd7c3eceedf6ed3a563f64241600f81bab9e"
+hash = "b14696f5265f2bb88cc074424e48536a5e5a5940b32d0b4e81f9db96dcb6a294"
 
 [[files]]
 file = "kubejs/client_scripts/dimdungeons_ponder.js"

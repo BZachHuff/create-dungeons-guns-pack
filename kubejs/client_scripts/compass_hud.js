@@ -427,3 +427,26 @@ ClientEvents.paintScreen(event => {
         event.text(entry.text, labelX, COMPASS_Y + 3, labelColor, true)
     }
 })
+
+// Move Jade's default top-center tooltip out from behind the compass into the top-left corner
+;(function relocateOverlappingJadeTooltip() {
+    try {
+        var JadeClass = Java.loadClass('snownee.jade.Jade')
+        var cfg = JadeClass.CONFIG.get()
+        if (!cfg) return
+        var overlay = cfg.getOverlay()
+        if (!overlay) return
+        var posX = Number(overlay.getOverlayPosX())
+        var posY = Number(overlay.getOverlayPosY())
+        if (posX >= 0.25 && posX <= 0.75 && posY >= 0.90) {
+            overlay.setOverlayPosX(0.0)
+            overlay.setOverlayPosY(0.99)
+            overlay.setAnchorX(0.0)
+            overlay.setAnchorY(0.0)
+            JadeClass.CONFIG.save()
+            console.info('[CompassHUD] Relocated overlapping Jade tooltip to top-left corner (0.0, 0.99)')
+        }
+    } catch (e) {
+        console.warn('[CompassHUD] Jade tooltip relocation skipped: ' + e)
+    }
+})()
