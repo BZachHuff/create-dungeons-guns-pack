@@ -297,6 +297,10 @@ file = "kubejs/server_scripts/easy_harvest.js"
 hash = "9e3930b827d591a96e278061765f06cf78b4708993718cb327e5553cc1d41089"
 
 [[files]]
+file = "kubejs/server_scripts/eureka_tuning.js"
+hash = "f71f22c84363014fd8f1bde09125df5f4e319e7e4e282db37b57072218dfaf7d"
+
+[[files]]
 file = "kubejs/server_scripts/icebreaker_ships.js"
 hash = "31b110e6268da1175c257645f39ad29c9bc6a01235c365da2da0e018a47d931f"
 
