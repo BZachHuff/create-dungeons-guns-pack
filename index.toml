@@ -17,6 +17,10 @@ file = "kubejs/client_scripts/compass_hud.js"
 hash = "f878d24f6aac302aec5eabf06a45dd7c3eceedf6ed3a563f64241600f81bab9e"
 
 [[files]]
+file = "kubejs/client_scripts/dimdungeons_ponder.js"
+hash = "7b5ae95798a54ad94e4f1324db19a9027d8d8bc1230d6085722b2e414194832f"
+
+[[files]]
 file = "kubejs/config/common.json"
 hash = "e00a67922942660d77c213379b5128a46c5abc894178b0be04006d325ff5f6b3"
 
