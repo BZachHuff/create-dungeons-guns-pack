@@ -317,6 +317,10 @@ file = "kubejs/server_scripts/floating_snow_cleanup.js"
 hash = "03a9c286adceee6973150161eba40dcd3555d98b652d0c70eaff6c8feb5afbc7"
 
 [[files]]
+file = "kubejs/server_scripts/grass_block_recipe.js"
+hash = "715e72fe38b784e355cba392326b4641d88507c197790f55acf1c85d16c90a03"
+
+[[files]]
 file = "kubejs/server_scripts/icebreaker_ships.js"
 hash = "31b110e6268da1175c257645f39ad29c9bc6a01235c365da2da0e018a47d931f"
 
