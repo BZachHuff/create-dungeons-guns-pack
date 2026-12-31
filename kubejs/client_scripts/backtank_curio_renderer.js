@@ -64,7 +64,7 @@ function renderCurioBacktank(stack, slotContext, ms, renderLayerParent, buffer, 
             .light(lightInt)
             .renderInto(ms, vc)
 
-        var deg = (2.0 * Number(AnimationTickHolder.getRenderTime(entity.level()))) % 360.0
+        var deg = (2.0 * Number(AnimationTickHolder.getRenderTime())) % 360.0
         cogs.center()
             .rotateYDegrees(180.0)
             .uncenter()

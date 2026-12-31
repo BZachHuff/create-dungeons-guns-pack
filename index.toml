@@ -14,7 +14,7 @@ hash = "1b2ea5eb714bd9c7a11db3e51b9f09d4372f9a80da72135b3863347440a4af83"
 
 [[files]]
 file = "kubejs/client_scripts/backtank_curio_renderer.js"
-hash = "aed5f528dc14e436ed9edb1276271cb0b26680a56242b3c759edca1b19a2a8fe"
+hash = "cb0f006e6d1d07ee868b44c824511622e825e712b91e87b1d3da41378f2b4b39"
 
 [[files]]
 file = "kubejs/client_scripts/cantrips_tooltips.js"
