@@ -305,6 +305,10 @@ file = "kubejs/server_scripts/eureka_tuning.js"
 hash = "4daba2871c854f33aedc8490c7169f68674b186aa50cd2da483024404379d14e"
 
 [[files]]
+file = "kubejs/server_scripts/floating_snow_cleanup.js"
+hash = "03a9c286adceee6973150161eba40dcd3555d98b652d0c70eaff6c8feb5afbc7"
+
+[[files]]
 file = "kubejs/server_scripts/icebreaker_ships.js"
 hash = "31b110e6268da1175c257645f39ad29c9bc6a01235c365da2da0e018a47d931f"
 
