@@ -186,8 +186,8 @@ LevelEvents.tick(event => {
         if (clustersCleared >= MAX_CLUSTERS_PER_TICK) break
         p = players.get(i)
         if (!p) continue
-        px = Math.floor(Number(p.x))
-        pz = Math.floor(Number(p.z))
+        px = Math.floor(Number(p.getX()))
+        pz = Math.floor(Number(p.getZ()))
 
         for (s = 0; s < SAMPLES_PER_PLAYER; s++) {
             if (clustersCleared >= MAX_CLUSTERS_PER_TICK) break

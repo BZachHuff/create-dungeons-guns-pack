@@ -42,8 +42,8 @@ function isWeather2RainAt(level, x, z) {
             if (obj.canSnowFromCloudTemperature) continue
             pos = obj.pos
             if (!pos) continue
-            dx = Number(pos.x) - x
-            dz = Number(pos.z) - z
+            dx = Number(pos.x()) - x
+            dz = Number(pos.z()) - z
             rad = Number(obj.getSize())
             if (rad < 32) rad = 32
             if ((dx * dx + dz * dz) <= (rad * rad)) {
@@ -69,8 +69,8 @@ LevelEvents.tick(event => {
     for (i = 0; i < players.size(); i++) {
         p = players.get(i)
         if (!p) continue
-        px = Math.floor(Number(p.x))
-        pz = Math.floor(Number(p.z))
+        px = Math.floor(Number(p.getX()))
+        pz = Math.floor(Number(p.getZ()))
 
         rainingHere = vanillaRaining || isWeather2RainAt(level, px, pz)
         if (!rainingHere) continue

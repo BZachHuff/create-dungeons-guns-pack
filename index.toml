@@ -314,7 +314,7 @@ hash = "4daba2871c854f33aedc8490c7169f68674b186aa50cd2da483024404379d14e"
 
 [[files]]
 file = "kubejs/server_scripts/floating_snow_cleanup.js"
-hash = "03a9c286adceee6973150161eba40dcd3555d98b652d0c70eaff6c8feb5afbc7"
+hash = "168c069403e6b26a16499584e958404078aa8ac58012acb35941c096bcf6e72a"
 
 [[files]]
 file = "kubejs/server_scripts/grass_block_recipe.js"
@@ -338,7 +338,7 @@ hash = "958e81239ca6469478860e9ffd725160ceefa0da473f578b52aa92edd4714cb2"
 
 [[files]]
 file = "kubejs/server_scripts/rain_melts_snow.js"
-hash = "ac2dd1da359429a5d4c5b8e1ce7e38c07871ca619d8664b8a60575cff81760c4"
+hash = "ea3074776723e29129d663520289a11a31a3d908d565eec581e6618e73fe57da"
 
 [[files]]
 file = "kubejs/server_scripts/slab_to_planks.js"
