@@ -30,10 +30,10 @@ Ponder.registry(event => {
         scene.world.setBlocks([3, 1, 4, 5, 1, 4], 'minecraft:stone_bricks', false)
         scene.world.setBlocks([3, 2, 4, 3, 4, 4], 'minecraft:stone_bricks', false)
         scene.world.setBlocks([5, 2, 4, 5, 4, 4], 'minecraft:stone_bricks', false)
-        // Top-center Portal Keystone facing south toward viewer
+        // Top-center Portal Keystone facing north toward camera
         scene.world.setBlock([4, 4, 4], 'dimdungeons:block_portal_keyhole', false)
         scene.world.modifyBlock([4, 4, 4], state => {
-            var s = state.with('facing', 'south')
+            var s = state.with('facing', 'north')
             if (lit) s = s.with('filled', 'true').with('lit', 'true')
             return s
         }, false)
@@ -76,7 +76,7 @@ Ponder.registry(event => {
                 // Step 2: Portal Keystone at top center
                 scene.addKeyframe()
                 scene.world.setBlock([4, 4, 4], 'dimdungeons:block_portal_keyhole', true)
-                scene.world.modifyBlock([4, 4, 4], state => state.with('facing', 'south'), false)
+                scene.world.modifyBlock([4, 4, 4], state => state.with('facing', 'north'), false)
                 scene.text(70, 'Place a Portal Keystone in the top-center slot (Gilded Portal Block + Eye of Ender + Trapped Chest).', [4.5, 4.5, 4.5])
                     .placeNearTarget()
                 scene.idle(80)
@@ -104,7 +104,7 @@ Ponder.registry(event => {
                     .withItem('dimdungeons:item_portal_key')
                 scene.idle(25)
 
-                scene.world.modifyBlock([4, 4, 4], state => state.with('facing', 'south').with('filled', 'true').with('lit', 'true'), false)
+                scene.world.modifyBlock([4, 4, 4], state => state.with('facing', 'north').with('filled', 'true').with('lit', 'true'), false)
                 scene.world.setBlocks([4, 2, 4, 4, 3, 4], 'dimdungeons:block_gold_portal', true)
                 scene.world.modifyBlocks([4, 2, 4, 4, 3, 4], state => state.with('axis', 'x'), false)
                 scene.text(80, 'Right-click the Keystone with an activated Portal Key to open the dungeon! Swap keys anytime.', [4.5, 3.0, 4.5])
@@ -166,20 +166,20 @@ Ponder.registry(event => {
                     .placeNearTarget()
                 scene.idle(80)
 
-                // Hang white/purple banners on the spires
+                // Hang white/purple banners on the front (camera-facing north side) of the spires
                 scene.addKeyframe()
-                scene.world.setBlock([1, 2, 5], 'minecraft:purple_wall_banner', true)
-                scene.world.modifyBlock([1, 2, 5], state => state.with('facing', 'south'), false)
-                scene.world.setBlock([7, 2, 5], 'minecraft:purple_wall_banner', true)
-                scene.world.modifyBlock([7, 2, 5], state => state.with('facing', 'south'), false)
-                scene.world.showSection([1, 2, 5, 7, 2, 5], 'north')
-                scene.text(75, 'Hang White or Purple Banners on the front of both side spires.', [1.5, 2.5, 5.5])
+                scene.world.setBlock([1, 2, 3], 'minecraft:purple_wall_banner', true)
+                scene.world.modifyBlock([1, 2, 3], state => state.with('facing', 'north'), false)
+                scene.world.setBlock([7, 2, 3], 'minecraft:purple_wall_banner', true)
+                scene.world.modifyBlock([7, 2, 3], state => state.with('facing', 'north'), false)
+                scene.world.showSection([1, 2, 3, 7, 2, 3], 'south')
+                scene.text(75, 'Hang White or Purple Banners on the front of both side spires.', [1.5, 2.5, 3.5])
                     .placeNearTarget()
                 scene.idle(85)
 
                 // Light up portal
                 scene.addKeyframe()
-                scene.world.modifyBlock([4, 4, 4], state => state.with('facing', 'south').with('filled', 'true').with('lit', 'true'), false)
+                scene.world.modifyBlock([4, 4, 4], state => state.with('facing', 'north').with('filled', 'true').with('lit', 'true'), false)
                 scene.world.setBlocks([4, 2, 4, 4, 3, 4], 'dimdungeons:block_gold_portal', true)
                 scene.world.modifyBlocks([4, 2, 4, 4, 3, 4], state => state.with('axis', 'x'), false)
                 scene.text(85, 'Your portal now accepts Advanced Keys — double-sized dungeons with high-tier loot & Spell Scrolls!', [4.5, 3.0, 4.5])
