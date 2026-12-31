@@ -321,6 +321,10 @@ file = "kubejs/server_scripts/progression.js"
 hash = "958e81239ca6469478860e9ffd725160ceefa0da473f578b52aa92edd4714cb2"
 
 [[files]]
+file = "kubejs/server_scripts/rain_melts_snow.js"
+hash = "ac2dd1da359429a5d4c5b8e1ce7e38c07871ca619d8664b8a60575cff81760c4"
+
+[[files]]
 file = "kubejs/server_scripts/slab_to_planks.js"
 hash = "1213d6a087f028ebb06fbbc4d51e3217f342d4638aa7c798f8ed873dba2cea77"
 
