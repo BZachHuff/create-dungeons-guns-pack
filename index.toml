@@ -13,6 +13,10 @@ file = "kubejs/assets/controlify/controllers/default_bind/default.json"
 hash = "1b2ea5eb714bd9c7a11db3e51b9f09d4372f9a80da72135b3863347440a4af83"
 
 [[files]]
+file = "kubejs/client_scripts/backtank_curio_renderer.js"
+hash = "aed5f528dc14e436ed9edb1276271cb0b26680a56242b3c759edca1b19a2a8fe"
+
+[[files]]
 file = "kubejs/client_scripts/cantrips_tooltips.js"
 hash = "40b61bf4fb99077b2a714954e9e605a79bf89af99dc199965e36eaf3e1bf7359"
 
