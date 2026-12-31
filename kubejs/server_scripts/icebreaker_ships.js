@@ -155,9 +155,9 @@ LevelEvents.tick(event => {
             b = ironBlocks[i]
             tmpVec.set(b.x + 0.5, b.y + 0.5, b.z + 0.5)
             shipToWorld.transformPosition(tmpVec)
-            cx = Math.floor(Number(tmpVec.x) + leadX)
-            cy = Math.floor(Number(tmpVec.y))
-            cz = Math.floor(Number(tmpVec.z) + leadZ)
+            cx = Math.floor(Number(tmpVec.x()) + leadX)
+            cy = Math.floor(Number(tmpVec.y()))
+            cz = Math.floor(Number(tmpVec.z()) + leadZ)
             ckey = cx + ',' + cy + ',' + cz
             if (seenCenters[ckey]) continue
             seenCenters[ckey] = true
