@@ -703,6 +703,10 @@ hash = "a60c348bff2f7e1214cfb9aae908b5abce7c685827c441eb26902db9531604af"
 metafile = true
 
 [[files]]
+file = "mods/tradclimb-1.0.0.jar"
+hash = "c1811483420ac26036ee889f11ad2baf3400f3d13fdd660a04fa127dd167cbb4"
+
+[[files]]
 file = "mods/treechop.pw.toml"
 hash = "f156304cd261a234aee02630dc33e8ad6b3a10898d5b0a7069d1a88f9b607813"
 metafile = true
