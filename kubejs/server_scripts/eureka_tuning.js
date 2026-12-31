@@ -11,7 +11,7 @@ function applyEurekaTuning() {
         srv.setEnginePowerLinear(2500000.0)
         srv.setMaxSpeedFromEngines(18.0)
         srv.setLinearMassScaling(0.00005)
-        srv.setWaterContactRequiredForNonFlyingShipEngine(0.02)
+        srv.setWaterContactRequiredForNonFlyingShipEngine(0.0)
         console.info(
             '[EurekaTuning] Applied enginePowerLinear=' + srv.getEnginePowerLinear()
             + ', maxSpeedFromEngines=' + srv.getMaxSpeedFromEngines()

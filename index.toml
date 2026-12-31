@@ -298,7 +298,7 @@ hash = "9e3930b827d591a96e278061765f06cf78b4708993718cb327e5553cc1d41089"
 
 [[files]]
 file = "kubejs/server_scripts/eureka_tuning.js"
-hash = "c4af0e956d97c469f82ac1538f6a9925d6f9496b68246a9ebabc50f91912360b"
+hash = "4daba2871c854f33aedc8490c7169f68674b186aa50cd2da483024404379d14e"
 
 [[files]]
 file = "kubejs/server_scripts/icebreaker_ships.js"
