@@ -285,6 +285,10 @@ file = "kubejs/data/vintage_origins/powers/triton_stats.json"
 hash = "562fa5c44994e11f28d7a081dfd9a5e26ef2b06af7dadb95973699d3ba95df23"
 
 [[files]]
+file = "kubejs/server_scripts/bamboo_charcoal.js"
+hash = "3e58d6d0364fc234c36967732abf75db97c233279ea672406c48c19474a8e22a"
+
+[[files]]
 file = "kubejs/server_scripts/cantrips.js"
 hash = "f5f7ef840077f3d884293a8375942ae3454a2472807105fa44e0f9af12c12688"
 
