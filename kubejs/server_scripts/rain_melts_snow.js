@@ -24,6 +24,16 @@ var BLOCK_SNOW = Blocks.SNOW
 var STATE_AIR = Blocks.AIR.defaultBlockState()
 var PROP_LAYERS = SnowLayerBlock.LAYERS
 
+// Pre-build layer BlockStates 1..8 using explicit string keys so Rhino never calls Integer.valueOf("3.0")
+var SNOW_LAYER_STATES = {}
+SNOW_LAYER_STATES[1] = BLOCK_SNOW.defaultBlockState().setValue(PROP_LAYERS, JavaInteger.valueOf('1'))
+SNOW_LAYER_STATES[2] = BLOCK_SNOW.defaultBlockState().setValue(PROP_LAYERS, JavaInteger.valueOf('2'))
+SNOW_LAYER_STATES[3] = BLOCK_SNOW.defaultBlockState().setValue(PROP_LAYERS, JavaInteger.valueOf('3'))
+SNOW_LAYER_STATES[4] = BLOCK_SNOW.defaultBlockState().setValue(PROP_LAYERS, JavaInteger.valueOf('4'))
+SNOW_LAYER_STATES[5] = BLOCK_SNOW.defaultBlockState().setValue(PROP_LAYERS, JavaInteger.valueOf('5'))
+SNOW_LAYER_STATES[6] = BLOCK_SNOW.defaultBlockState().setValue(PROP_LAYERS, JavaInteger.valueOf('6'))
+SNOW_LAYER_STATES[7] = BLOCK_SNOW.defaultBlockState().setValue(PROP_LAYERS, JavaInteger.valueOf('7'))
+
 var MELT_INTERVAL_TICKS = 5        // Every 0.25 seconds
 var RAIN_SAMPLES_PER_PLAYER = 120  // Columns sampled per interval in normal rain
 var THUNDER_SAMPLES_PER_PLAYER = 240 // Columns sampled per interval in thunderstorms
@@ -121,9 +131,9 @@ LevelEvents.tick(event => {
                 if (biome && biome.coldEnoughToSnow(mpos)) continue
             }
 
-            layers = Number(state.getValue(PROP_LAYERS))
-            if (layers > 1) {
-                level.setBlock(mpos.immutable(), state.setValue(PROP_LAYERS, JavaInteger.valueOf(layers - 1)), 3)
+            layers = Number(state.getValue(PROP_LAYERS)) | 0
+            if (layers > 1 && SNOW_LAYER_STATES[layers - 1]) {
+                level.setBlock(mpos.immutable(), SNOW_LAYER_STATES[layers - 1], 3)
             } else {
                 level.setBlock(mpos.immutable(), STATE_AIR, 3)
             }
