@@ -411,6 +411,10 @@ hash = "a613f5d2df911fea606968bbdb56eebfd05ac02ada846cf0d2e56e72345d9338"
 metafile = true
 
 [[files]]
+file = "mods/colorwheel-forge-1.3.3+mc1.20.1.jar"
+hash = "72f000a6b417855b597da68220eeaa959470e8c8f3f07bb23f4cadd27155013b"
+
+[[files]]
 file = "mods/connector.pw.toml"
 hash = "28ec0fe825391261f68b2de4f7719f29dbc7b8c5a02876e6acfde975375cf3f4"
 metafile = true
@@ -618,6 +622,10 @@ hash = "7f5a7cc6134e81f6f9411e353d5f92bee50fba2edfbc738b1fb3732a54cf51ba"
 metafile = true
 
 [[files]]
+file = "mods/oculus-mc1.20.1-1.8.0.jar"
+hash = "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef"
+
+[[files]]
 file = "mods/origins-forge.pw.toml"
 hash = "736d3d09ea2fb87f8477f72d81a1f17b8ba6ad61a9cee9c122a37b2ccbdd62c9"
 metafile = true
@@ -753,3 +761,7 @@ metafile = true
 [[files]]
 file = "packwiz-installer-bootstrap.jar"
 hash = "a8fbb24dc604278e97f4688e82d3d91a318b98efc08d5dbfcbcbcab6443d116c"
+
+[[files]]
+file = "shaderpacks/ComplementaryUnbound_r5.10.1.zip"
+hash = "95384e400bf6dc924b12fa0f87c5a645bca3186575d8e1eb9684c835cb4a8c96"
