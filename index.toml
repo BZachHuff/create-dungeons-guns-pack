@@ -361,10 +361,6 @@ file = "kubejs/server_scripts/wake_alarm.js"
 hash = "96f33e1a85dd1ee5c4077a2a35684cbb5f363196c58757a963be46e4abbd959a"
 
 [[files]]
-file = "kubejs/server_scripts/wall_side_torches.js"
-hash = "0c370a002ac855fb056e3d9968eb1b0d756592d2c0d251cfd0bcaffb5fc636c5"
-
-[[files]]
 file = "kubejs/startup_scripts/cantrips.js"
 hash = "ef87e845dc8d3a70bca6fe32e560ae337a4ee487b948264deb83adfccd8dc2da"
 
