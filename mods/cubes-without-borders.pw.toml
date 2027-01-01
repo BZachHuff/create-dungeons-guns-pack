@@ -1,0 +1,13 @@
+name = "Cubes Without Borders"
+filename = "cwb-5.0.1+1.20.0.forge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ETlrkaYF/versions/yd6WzSC4/cwb-5.0.1%2B1.20.0.forge.jar"
+hash-format = "sha512"
+hash = "bceb0a36a31ff297bf013a7de69c4360119ef986050ac6ac9fe947d700fc30e484e27f94dd0ac1b8b064faf021bee698ec282411cb7371852955b78bb3626fbd"
+
+[update]
+[update.modrinth]
+mod-id = "ETlrkaYF"
+version = "yd6WzSC4"
