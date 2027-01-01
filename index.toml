@@ -338,7 +338,7 @@ hash = "958e81239ca6469478860e9ffd725160ceefa0da473f578b52aa92edd4714cb2"
 
 [[files]]
 file = "kubejs/server_scripts/rain_melts_snow.js"
-hash = "ea3074776723e29129d663520289a11a31a3d908d565eec581e6618e73fe57da"
+hash = "07a7f7a1edafb701208a7fcd78e2aeec70a64d3670429fdcbb4d27b3d5090c3e"
 
 [[files]]
 file = "kubejs/server_scripts/slab_to_planks.js"
