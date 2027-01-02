@@ -353,6 +353,10 @@ file = "kubejs/server_scripts/smart_double_chest.js"
 hash = "3c1b904d56bcd16ad69e86c6e6b53bb1e1d1b5925540be9af05e798989566ca0"
 
 [[files]]
+file = "kubejs/server_scripts/stronghold_compass.js"
+hash = "89eec3ee654f1b484297bff426bbe627b1686cb6388df7a29f8fa26c370173de"
+
+[[files]]
 file = "kubejs/server_scripts/teams_nametags.js"
 hash = "95164c04859ac3cf6b9ceed6eaee885132fbcb135e538f9583ee6277330d36ae"
 
