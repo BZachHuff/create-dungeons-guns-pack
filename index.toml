@@ -270,7 +270,7 @@ hash = "2207c402685be0d71ad2dd256ea418fe5d140031494530ef43b240ed3c2ed686"
 
 [[files]]
 file = "kubejs/assets/minecraft/models/item/compass.json"
-hash = "ff39e67acae3e31effa7cf32d8748b2f1328749e33d25aa1947e59d95ac4b0e2"
+hash = "d2648db15469157e6dd2597071252f063f9254c55e259f83508a7604db044a7f"
 
 [[files]]
 file = "kubejs/client_scripts/backtank_curio_renderer.js"

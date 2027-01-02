@@ -207,7 +207,7 @@
         "custom_model_data": 7701,
         "angle": 0.0
       },
-      "model": "kubejs:item/stronghold_compass_item/compass"
+      "model": "kubejs:item/stronghold_compass_16"
     },
     {
       "predicate": {
@@ -431,7 +431,7 @@
         "custom_model_data": 7701,
         "angle": 0.984375
       },
-      "model": "kubejs:item/stronghold_compass_item/compass"
+      "model": "kubejs:item/stronghold_compass_16"
     }
   ]
 }
