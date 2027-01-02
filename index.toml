@@ -928,6 +928,11 @@ hash = "736d3d09ea2fb87f8477f72d81a1f17b8ba6ad61a9cee9c122a37b2ccbdd62c9"
 metafile = true
 
 [[files]]
+file = "mods/packet-fixer.pw.toml"
+hash = "ef0c8813eef47e8ffdce023dfee08152a5099817960dce86623b9a21e8b14be2"
+metafile = true
+
+[[files]]
 file = "mods/parcool.pw.toml"
 hash = "0e33d57c1796de19fcaaf05877e16b666f42aecbe6f8838ba3c933da3810987e"
 metafile = true
