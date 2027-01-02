@@ -5,6 +5,10 @@ file = "Setup-CreateDungeonsAndGuns.bat"
 hash = "cc1e2258b8bd239961eba274e5456fe98a2d6940522c80767a3a4d8266e5c5d8"
 
 [[files]]
+file = "Setup-CreateDungeonsAndGuns.sh"
+hash = "57fa83ff6fab5913fc99dee7b5cfc7f932666b94a78966b4de6bd6394a40ca88"
+
+[[files]]
 file = "kubejs/README.txt"
 hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
