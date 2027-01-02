@@ -10,8 +10,9 @@ var SoundSource = Java.loadClass('net.minecraft.sounds.SoundSource')
 ServerEvents.recipes(event => {
     var result = Item.of('minecraft:compass', {
         StrongholdCompass: 1,
+        CustomModelData: 7701,
         display: {
-            Name: '{"text":"Stronghold Compass","color":"light_purple","italic":false}',
+            Name: '{"text":"Stronghold Compass","color":"gold","italic":false}',
             Lore: [
                 '{"text":"Right-click in the Overworld to attune","color":"gray","italic":false}',
                 '{"text":"to the nearest End Portal Stronghold.","color":"gray","italic":false}'
@@ -59,6 +60,7 @@ ItemEvents.rightClicked('minecraft:compass', event => {
     posTag.putInt('X', sx)
     posTag.putInt('Y', 0)
     posTag.putInt('Z', sz)
+    nbt.putInt('CustomModelData', 7701)
     nbt.put('LodestonePos', posTag)
     nbt.putString('LodestoneDimension', 'minecraft:overworld')
     nbt.putBoolean('LodestoneTracked', false)

@@ -13,6 +13,266 @@ file = "kubejs/assets/controlify/controllers/default_bind/default.json"
 hash = "1b2ea5eb714bd9c7a11db3e51b9f09d4372f9a80da72135b3863347440a4af83"
 
 [[files]]
+file = "kubejs/assets/kubejs/models/item/stronghold_compass_00.json"
+hash = "948385bd1d1c5016852cd8f48e06a0b188b9739d4ee2d754f80472d755495904"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/stronghold_compass_01.json"
+hash = "12f580282abbd3ad385a50ea47558f508b541218cb79bbeefc59853cf5dead6a"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/stronghold_compass_02.json"
+hash = "2ab9bceeb773644b2fc3c893d10e378f82c245bdf5d31278aae2550cb8283d98"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/stronghold_compass_03.json"
+hash = "7f228b4681ada876d0d400c4c67ea92e4537d24a9148f2625a1c0fd7d59c0c52"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/stronghold_compass_04.json"
+hash = "12a30aa8521866afdd198ec6a0c34447b3f19e27bc4a274372bd714337490e2f"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/stronghold_compass_05.json"
+hash = "4b92aa5eb590f87a487cde98cc3f2b08089957e9324045657d2f4c63437f6a8f"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/stronghold_compass_06.json"
+hash = "eb4d006ed2948b5ff6acc6d126ba8e185bae7a0b5d397d0282d094b16ad34ded"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/stronghold_compass_07.json"
+hash = "2aa4378d61b517128289586998d83b3e11d323feeebe151237481bacf88c52c6"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/stronghold_compass_08.json"
+hash = "d27ef7f2cbd6f62c980d68e979afbaf95ee55647549170738a283676656b4c57"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/stronghold_compass_09.json"
+hash = "29957e54b8ccd10eb2bbae4b3448654b5e80c8d454f9f4647ebe0b41f3b65a43"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/stronghold_compass_10.json"
+hash = "41f54f09ef95e0abbfba70d9f648dbf7d5abad399ade64f94db53793f8805acd"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/stronghold_compass_11.json"
+hash = "b2681e8f5f54484bebb76c107f29f7c41c4bc84cd14bd1b84d400c33ef9a41c4"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/stronghold_compass_12.json"
+hash = "42a0d213f471a5407222e0675cff2feaa385c7a8e5c725abb845a3c1ba6725c4"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/stronghold_compass_13.json"
+hash = "ba5c7672f5980f0638cdabb41266b23708130d29c4b0d9f92035c64f3bfab7e6"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/stronghold_compass_14.json"
+hash = "b221c21b923400eb1960691291264fd85e9f8192240808f8b36f4527fb366c14"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/stronghold_compass_15.json"
+hash = "41b1c541a176d5a6fdfc0f9c9f2b6baaea262ab6937385a203e60e3ca983ebc4"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/stronghold_compass_16.json"
+hash = "552074dffca01881b7839c1fd94945d871e56384ba50a7f31acba1adbec96d67"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/stronghold_compass_17.json"
+hash = "ecfecb8a555e86e507751cb4d9e512b28ad138ddd03e1a9fa6def7dc0513e6b4"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/stronghold_compass_18.json"
+hash = "9933611a36c3873065611e2dfd51d0f3b7536caa8897cbe1a9e21bc2e5709344"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/stronghold_compass_19.json"
+hash = "b895b6b9c19388b2da4cd04abadbaa1b86bffae4ad32f0658b8164608ec3752c"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/stronghold_compass_20.json"
+hash = "2b7009d6e6949359e7aaf95d3018ad9fd7a4a45f47a1c4b2e02d849b61aa92a8"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/stronghold_compass_21.json"
+hash = "1b2eb7ebce1a0fe837a1a7decf8014ceab3af638d351e01a99d14b39188dff61"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/stronghold_compass_22.json"
+hash = "d0ac1d393e30bd21565c24cc4dd8c4f088f36b0c6f6ffa0642fffe074c4d0b0f"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/stronghold_compass_23.json"
+hash = "4302c2e0b721029d0b444250f8abc0ccecfc19a94d5f8915ea98d438b930e286"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/stronghold_compass_24.json"
+hash = "c28b239b81f95efaef75b38a9f3b4f84615d6a23046dcd82913e5f43bf72dc19"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/stronghold_compass_25.json"
+hash = "038d069a7ca57b494cb456428b8fd9482f21334977bc7230540b1628a7fbd3a6"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/stronghold_compass_26.json"
+hash = "59c5c7864556af2795ecba94d7590ef62df924f54f0e7cf6f4e1010cda955222"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/stronghold_compass_27.json"
+hash = "135e180a7dd1865b39047a129fb00e66751dd85d99338f6ea99160e066a31039"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/stronghold_compass_28.json"
+hash = "360689d80237ee3280397d9fb78ffb5539721b818a2b71cc2b4fac50184de908"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/stronghold_compass_29.json"
+hash = "1217060384f0b3c782f26c4e8ccea96b12bdeb3b44a20a44f684f87d6783eb2d"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/stronghold_compass_30.json"
+hash = "3b40f2ef53d58f58a93a3eb85e7092796c0b4bcda7021023444a7ab41426b676"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/stronghold_compass_31.json"
+hash = "93e53a2833cf31c9fab16f86171a6a13e145a1bc0a13e1b5922c2374f612255a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/stronghold_compass_00.png"
+hash = "cd823f16d48a6bd68877a1e2c138bb556e55c474fcb8d61f9bb39aaa65b7e0d2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/stronghold_compass_01.png"
+hash = "d07e22e7cd57cfb5dbc0e5042bb0435b15494c88d533583caad4a8ce2e628e79"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/stronghold_compass_02.png"
+hash = "d0e6bb99c9371b6a93e362aed4da6643e3a03d3958b82f652cbd8b00d28de668"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/stronghold_compass_03.png"
+hash = "28611a627c079d02e2eac8cddee15861ff61c56b58918384e34351c2ee738282"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/stronghold_compass_04.png"
+hash = "fc0c53a8d434501e62223dec8de3838966236073f8aa46afbf87f45bb0a7c84f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/stronghold_compass_05.png"
+hash = "06d66c867a0ccfe5fce4c46e149d18dcd878c2208bde7593c93a9aa6aa212b85"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/stronghold_compass_06.png"
+hash = "bd614502c9290bd64a1ed102c801dde278b4324ca82cde4232ab7136defaa46d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/stronghold_compass_07.png"
+hash = "1db15b4461b1c84836276a6075fca8bf4d5e44e2949bf0b01d5a025a7980bac6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/stronghold_compass_08.png"
+hash = "6d898a0023153e0408f64e729ddcbed98eecd5b121c37327d8814bcd3e2b8ac8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/stronghold_compass_09.png"
+hash = "1db15b4461b1c84836276a6075fca8bf4d5e44e2949bf0b01d5a025a7980bac6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/stronghold_compass_10.png"
+hash = "a99437b13884616dec81657126ce60366deac10962ce957e9ccfde0887b8b167"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/stronghold_compass_11.png"
+hash = "a0d0c99bbd75d38c63870456b0dea68a9f2bb43948a6530a4dc868f8c8752ff3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/stronghold_compass_12.png"
+hash = "e9847e1e61dcd027d134c3fcdd54e568a9b06a928ac6a0ba7b56bcbc9de04d44"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/stronghold_compass_13.png"
+hash = "a1b6295197360123f15e87bcf349a79ddf3a0c26388206e375de555462cb50f9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/stronghold_compass_14.png"
+hash = "8e49ef090d3696ef482dcce5f67e53151f0ca861d64d0370b0d73b68b8b64fea"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/stronghold_compass_15.png"
+hash = "c01b7914e09fb037221c58468671c166e75976c786ebe75204f17935d6fc757e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/stronghold_compass_16.png"
+hash = "ae9cc9770776c7bccaab269cfdf021a1a76f4d9d37851530b9d149a4223e3ed8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/stronghold_compass_17.png"
+hash = "87dc5320ffb9c83dd746891f1dacdf4ba3056d36ca92c42f61ae55460427ed2c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/stronghold_compass_18.png"
+hash = "8abbef2c8c68e16ef1413cd70e911e0a30b7fe49077be445bfbd662827ac46b1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/stronghold_compass_19.png"
+hash = "54420ef53ac0cc6fa69c869009b005bec2d3fa239684b0ebd583f1a91b0611e5"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/stronghold_compass_20.png"
+hash = "a73e7977b242ac777d59be3da2852ae81fc7b01bf9c0a9a36ea5dd87ffa8385f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/stronghold_compass_21.png"
+hash = "1a9cc1837c5eafac7cafc814f7bc6a964b5d7e5a0cb3dd4a8f4d5fbddc3e1325"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/stronghold_compass_22.png"
+hash = "2005f33dec059f88f137e8e79cb759fcf80ce84b90db7f5c19b133bf7ed8d764"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/stronghold_compass_23.png"
+hash = "a1d607d02b3d4d2ac99e3307584f8969ab18c79ac39421779febe73e6a66976c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/stronghold_compass_24.png"
+hash = "a1d607d02b3d4d2ac99e3307584f8969ab18c79ac39421779febe73e6a66976c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/stronghold_compass_25.png"
+hash = "a1d607d02b3d4d2ac99e3307584f8969ab18c79ac39421779febe73e6a66976c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/stronghold_compass_26.png"
+hash = "2615eecb7d0899772eda40573be5944e86bc42681f66e5e6b59386013877d0d4"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/stronghold_compass_27.png"
+hash = "26dd6b925104e9a69ee7a67ee412abf68a32f1cdb2bf00577821ef4600ac7aa2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/stronghold_compass_28.png"
+hash = "26dd6b925104e9a69ee7a67ee412abf68a32f1cdb2bf00577821ef4600ac7aa2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/stronghold_compass_29.png"
+hash = "2add9be250a49263c19a24121e0324a94ec0c0a7624b2575aa093a4dbefe46dd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/stronghold_compass_30.png"
+hash = "11ce41f30e1fdc8af0320bbd7277e7678acd938d673a4f4ffa5697107e659eac"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/stronghold_compass_31.png"
+hash = "2207c402685be0d71ad2dd256ea418fe5d140031494530ef43b240ed3c2ed686"
+
+[[files]]
+file = "kubejs/assets/minecraft/models/item/compass.json"
+hash = "ff39e67acae3e31effa7cf32d8748b2f1328749e33d25aa1947e59d95ac4b0e2"
+
+[[files]]
 file = "kubejs/client_scripts/backtank_curio_renderer.js"
 hash = "cb0f006e6d1d07ee868b44c824511622e825e712b91e87b1d3da41378f2b4b39"
 
@@ -354,7 +614,7 @@ hash = "3c1b904d56bcd16ad69e86c6e6b53bb1e1d1b5925540be9af05e798989566ca0"
 
 [[files]]
 file = "kubejs/server_scripts/stronghold_compass.js"
-hash = "89eec3ee654f1b484297bff426bbe627b1686cb6388df7a29f8fa26c370173de"
+hash = "155bae55b1b0e07beee3f506a7e287ddf7f522c0a1ec518ecd3bf4354f5e7f07"
 
 [[files]]
 file = "kubejs/server_scripts/teams_nametags.js"
