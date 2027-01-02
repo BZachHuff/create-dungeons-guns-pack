@@ -321,6 +321,10 @@ file = "kubejs/config/web_server.json"
 hash = "66f7aabf186fa5aaa873aefa7358f2e5734b1ac75e1d916c32c070779ffb4ded"
 
 [[files]]
+file = "kubejs/data/curios/curios/slots/back.json"
+hash = "5a13384727d7dab75049f076072e0f3011e9da8c5cae8a65a85eeed0a137cb91"
+
+[[files]]
 file = "kubejs/data/dungeons_arise/worldgen/structure_set/major_structures.json"
 hash = "f9dd00aa31c999dc262e73778906210862e4181f6773e36253ad8ec8a02cd92e"
 
@@ -781,6 +785,16 @@ metafile = true
 [[files]]
 file = "mods/domum_ornamentum-1.20.1-1.0.304-snapshot-universal.jar"
 hash = "3a5e8495da3acb3b331393d5131cef03068ee5df2164828e9c22a472f071455f"
+
+[[files]]
+file = "mods/elytra-slot.pw.toml"
+hash = "b819114773db1e86fa897907d79abf9925f05a6ae3fd10f7a02cca41f3e9a0d2"
+metafile = true
+
+[[files]]
+file = "mods/elytra-trims.pw.toml"
+hash = "b47a85aa7d4a562c2026a4485f349c2433e9d93df23b9e3ec438472bd9d53cc6"
+metafile = true
 
 [[files]]
 file = "mods/embeddium.pw.toml"
