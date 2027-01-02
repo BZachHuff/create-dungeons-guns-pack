@@ -649,6 +649,10 @@ file = "kubejs/server_scripts/teams_nametags.js"
 hash = "95164c04859ac3cf6b9ceed6eaee885132fbcb135e538f9583ee6277330d36ae"
 
 [[files]]
+file = "kubejs/server_scripts/unbreakable_elytra.js"
+hash = "e6b2bb9544c1489bec309a9ed295952d72600dd4e77f4c9e30695940fa6717b7"
+
+[[files]]
 file = "kubejs/server_scripts/underwater_summons.js"
 hash = "af2fd4d5d1a0e10831a6df7d9c4e692e74c78221f31fb53b569d1247269729d8"
 
