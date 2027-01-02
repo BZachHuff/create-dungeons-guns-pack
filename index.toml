@@ -645,6 +645,10 @@ file = "kubejs/server_scripts/teams_nametags.js"
 hash = "95164c04859ac3cf6b9ceed6eaee885132fbcb135e538f9583ee6277330d36ae"
 
 [[files]]
+file = "kubejs/server_scripts/underwater_summons.js"
+hash = "ad6be6dc9071295367fd8762b6ca042d868ed8ac651a9394abdbecf248a2c390"
+
+[[files]]
 file = "kubejs/server_scripts/wake_alarm.js"
 hash = "96f33e1a85dd1ee5c4077a2a35684cbb5f363196c58757a963be46e4abbd959a"
 
