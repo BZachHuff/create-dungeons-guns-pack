@@ -145,6 +145,14 @@ file = "kubejs/assets/kubejs/models/item/stronghold_compass_31.json"
 hash = "93e53a2833cf31c9fab16f86171a6a13e145a1bc0a13e1b5922c2374f612255a"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/copper_diving_leggings.png"
+hash = "9b23d20f210631241778b14286a107bd77a04d05c35ecd9c9a1b70919857be2e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/netherite_diving_leggings.png"
+hash = "93e2913df53cef406638398aa34466681408963f63c843a44158f07b6f4322c3"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/stronghold_compass_00.png"
 hash = "cd823f16d48a6bd68877a1e2c138bb556e55c474fcb8d61f9bb39aaa65b7e0d2"
 
@@ -271,6 +279,14 @@ hash = "11ce41f30e1fdc8af0320bbd7277e7678acd938d673a4f4ffa5697107e659eac"
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/stronghold_compass_31.png"
 hash = "2207c402685be0d71ad2dd256ea418fe5d140031494530ef43b240ed3c2ed686"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/models/armor/copper_diving_layer_2.png"
+hash = "48ce2e14cf80b7ca949878263de6ecf51a532838ad90a087bb79c828ae3df5b1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/models/armor/netherite_diving_layer_2.png"
+hash = "d433beba57cccc4129632fdb0bba2dd22ef0e427f216a25e61b945ca0b044675"
 
 [[files]]
 file = "kubejs/assets/minecraft/models/item/compass.json"
@@ -569,6 +585,10 @@ file = "kubejs/server_scripts/curios_backtank.js"
 hash = "390c9a580f4097d13005fca70a9678e3eef233ff22c4a96820e0c130f2f9e96d"
 
 [[files]]
+file = "kubejs/server_scripts/diving_leggings.js"
+hash = "2acc19cfd42db7a24b784bc736241b2b63c6b3afa2dff02b5123b74d71e73199"
+
+[[files]]
 file = "kubejs/server_scripts/easy_harvest.js"
 hash = "9e3930b827d591a96e278061765f06cf78b4708993718cb327e5553cc1d41089"
 
@@ -631,6 +651,10 @@ hash = "96f33e1a85dd1ee5c4077a2a35684cbb5f363196c58757a963be46e4abbd959a"
 [[files]]
 file = "kubejs/startup_scripts/cantrips.js"
 hash = "ef87e845dc8d3a70bca6fe32e560ae337a4ee487b948264deb83adfccd8dc2da"
+
+[[files]]
+file = "kubejs/startup_scripts/diving_leggings.js"
+hash = "b3f8191338621904da72f52a0fbf9fba8d4502378a79cb1447106a8f44b77559"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"
