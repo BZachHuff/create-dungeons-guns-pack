@@ -617,6 +617,10 @@ file = "kubejs/server_scripts/parcool_grapple_fix.js"
 hash = "65b5575ddb17d3cadd770703131eaa5da5a35f585a5ee63edb1a3d80e438a9a6"
 
 [[files]]
+file = "kubejs/server_scripts/parcool_skilltree_sync.js"
+hash = "d08e0e638cfa68d2f7636055ff2ce96e4a178cf98eab2119a19e80873d2d1f1a"
+
+[[files]]
 file = "kubejs/server_scripts/progression.js"
 hash = "958e81239ca6469478860e9ffd725160ceefa0da473f578b52aa92edd4714cb2"
 
