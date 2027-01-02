@@ -787,6 +787,11 @@ file = "mods/domum_ornamentum-1.20.1-1.0.304-snapshot-universal.jar"
 hash = "3a5e8495da3acb3b331393d5131cef03068ee5df2164828e9c22a472f071455f"
 
 [[files]]
+file = "mods/elytra-physics.pw.toml"
+hash = "e748480fcec489b1d0ea5c5477e4796a027e7570832baa53ef3f9a7151d458d4"
+metafile = true
+
+[[files]]
 file = "mods/elytra-slot.pw.toml"
 hash = "b819114773db1e86fa897907d79abf9925f05a6ae3fd10f7a02cca41f3e9a0d2"
 metafile = true
